@@ -9,7 +9,7 @@ Each one stands on its own. Use one, use them all, or take one apart to see how 
 | **Tenrin Linux** | A Linux computer system, where the desktop and its apps are designed together | In progress |
 | **Gristle** | A terminal toolkit, for terminal apps that look designed | First up |
 | **Binky** | A coding agent that works with any model, including ones on your own computer | Planned |
-| **Otis** | A local AI runner. It finds, downloads and runs a model that suits your computer | Planned |
+| **Strider** | A local AI runner. It finds, downloads and runs a model that suits your computer | Planned |
 | **Brawl** | A programming language: small, fast and quick to learn | Planned |
 | **Bruiser** | A framework for building a complete app and hosting it yourself | Planned |
 | **Redspot** | A self-hosting tool. One command puts your app on your own server | Planned |
