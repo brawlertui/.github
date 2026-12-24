@@ -6,7 +6,7 @@ Each one stands on its own. Use one, use them all, or take one apart to see how 
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| **[Tenrin Linux](https://github.com/tenrinlinux/tenrin-linux)** | A Linux computer system, where the desktop and its apps are designed together | In progress |
+| **Tenrin Linux** | A Linux computer system, where the desktop and its apps are designed together | In progress |
 | **Terminal toolkit** | Terminal apps that look designed | First up |
 | **Coding agent** | Works with any model, including ones on your own computer | Planned |
 | **Local AI runner** | Finds, downloads and runs a model that suits your computer | Planned |
