@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jupitermission/.github/main/assets/identity/jupiter-mission-lockup-dark.svg">
+    <img src="https://raw.githubusercontent.com/jupitermission/.github/main/assets/identity/jupiter-mission-lockup-light.svg" alt="Jupiter Mission" width="560">
+  </picture>
+</p>
+
 # Jupiter Mission
 
 Open-source tools for making things. Personal projects, built for anyone to use.
