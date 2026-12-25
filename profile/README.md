@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jupitermission/.github/main/assets/identity/jupiter-mission-lockup-dark.svg">
-    <img src="https://raw.githubusercontent.com/jupitermission/.github/main/assets/identity/jupiter-mission-lockup-light.svg" alt="Jupiter Mission" width="560">
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/identity/jupiter-mission-lockup-dark.svg">
+    <img src="../assets/identity/jupiter-mission-lockup-light.svg" alt="Jupiter Mission" width="560">
   </picture>
 </p>
 
