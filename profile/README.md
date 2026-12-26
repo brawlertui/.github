@@ -13,10 +13,11 @@ Each one stands on its own. Use one, use them all, or take one apart to see how 
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| **Tenrin Linux** | A Linux computer system, where the desktop and its apps are designed together | In progress |
 | **Gristle** | A terminal application framework, for terminal apps that look designed | First up |
 | **Rumble** | An interface toolkit, for fast apps, bars and pop-ups | Planned |
 | **Ruckus** | A fast, lightweight terminal emulator | Planned |
 | **Domino** | A dashboard for your terminal: your projects, what changed, and whether it's saved | Planned |
+
+Used in [Tenrin Linux](https://github.com/tenrinlinux/tenrin-linux), a Linux computer system.
 
 Planned means planned: there's nothing to download yet. New projects are started one at a time. Names may change before a project's first release.
