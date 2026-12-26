@@ -23,6 +23,6 @@ Each one stands on its own. Use one, use them all, or take one apart to see how 
 | **Redspot** | A self-hosting tool. One command puts your app on your own server | Planned |
 | **Biscuits** | A sync engine, for apps that work offline, then catch up between devices | Planned |
 | **Wallop** | A code editor: fast, beautiful and ready when you open it | Planned |
-| **Heavy Metal** | A terminal, with your projects and history built in | Planned |
+| **Ruckus** | A fast, lightweight terminal emulator | Planned |
 
 Planned means planned: there's nothing to download yet. New projects are started one at a time. Names may change before a project's first release.
