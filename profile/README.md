@@ -7,17 +7,18 @@
 
 # Jupiter Mission
 
-Open-source tools for making things. Personal projects, built for anyone to use.
+Open-source tools for making things. Useful on their own, better together.
 
-Each one stands on its own. Use one, use them all, or take one apart to see how it works.
+Build an app for the terminal or the desktop, with the same look and the same controls. Use one tool, use them all, or take one apart to see how it works.
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| **Gristle** | A terminal application framework, for terminal apps that look designed | First up |
-| **Rumble** | An interface toolkit, for fast apps, bars and pop-ups | Planned |
-| **Ruckus** | A fast, lightweight terminal emulator | Planned |
+| **Gristle** | A terminal application framework | Early code |
+| **Rumble** | An interface toolkit, for fast apps, bars and pop-ups | Early code |
+| **Ruckus** | A terminal emulator | Planned |
 | **Domino** | A dashboard for your terminal: your projects, what changed, and whether it's saved | Planned |
+| **Strider** | One place to see your open terminals and coding agents, and jump to the right one | Planned |
 
-For anyone to use, on any Linux desktop. [Tenrin Linux](https://github.com/tenrinlinux/tenrin-linux) is being built with them.
+They're for anyone to use, in any project. [Tenrin Linux](https://github.com/tenrinlinux/tenrin-linux) is being built with them.
 
-Planned means planned: there's nothing to download yet. New projects are started one at a time. Names may change before a project's first release.
+There's nothing to download yet. Names may change before a project's first release.
