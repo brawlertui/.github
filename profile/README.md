@@ -18,6 +18,6 @@ Each one stands on its own. Use one, use them all, or take one apart to see how 
 | **Ruckus** | A fast, lightweight terminal emulator | Planned |
 | **Domino** | A dashboard for your terminal: your projects, what changed, and whether it's saved | Planned |
 
-Being built for [Tenrin Linux](https://github.com/tenrinlinux/tenrin-linux), a Linux computer system.
+For anyone to use, on any Linux desktop. [Tenrin Linux](https://github.com/tenrinlinux/tenrin-linux) is being built with them.
 
 Planned means planned: there's nothing to download yet. New projects are started one at a time. Names may change before a project's first release.
