@@ -9,23 +9,23 @@
 
 Open-source tools for making things. Useful on their own, better together.
 
-Six Rust tools, each with its own job. Use one, or combine them. A command-line tool, a terminal app and a desktop app can share behaviour without sharing a look.
+Jupiter Mission is an independent Rust ecosystem of libraries, tools and extensions. Each product has its own job. Use one, or combine them. A command-line tool, a terminal app and a desktop app can share behaviour without sharing a look.
 
 ### Build
 
 | Project | What it is | Status |
 | --- | --- | --- |
 | **Blutto** | A framework for command-line tools | Planned |
-| **Gristle** | A terminal application framework | Early code |
-| **Rumble** | A native graphical interface toolkit for Wayland | Early code |
+| [**Gristle**](https://github.com/jupitermission/gristle) | A terminal application framework | Early code |
+| [**Rumble**](https://github.com/jupitermission/rumble) | A native graphical interface toolkit for Wayland, with a standalone HUD runner | Early code |
 
 ### Work
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| **Ruckus** | A terminal emulator | Early code |
+| **Ruckus** | A Wayland terminal emulator | Early code |
 | **Domino** | A dashboard for projects and Git status | Planning |
-| **Strider** | A manager for terminal sessions, workspaces and coding agents | Planning |
+| **Strider** | Session and workspace management | Planning |
 
 Each product is meant to be useful on its own. Combining them is optional. [Tenrin Linux](https://github.com/tenrinlinux/tenrin-linux) is being built with them. Tenrin is an adopter, not a requirement.
 
