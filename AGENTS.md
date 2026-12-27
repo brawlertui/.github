@@ -14,7 +14,7 @@ This repository is the Jupiter Mission organisation front page. It is not a prod
 - Link only publicly accessible repositories. Do not add broken links to private ones.
 - Keep Blutto marked as planned until a repository exists.
 - Tenrin Linux is an adopter, not a Jupiter Mission product or a requirement.
-- This repository stays private until Finn gives separate approval to make it public.
+- This repository is public.
 
 ## Rules
 
