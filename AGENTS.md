@@ -1,0 +1,27 @@
+# AGENTS.md
+
+GitHub is the engineering source of truth for this repository.
+
+This repository is the Jupiter Mission organisation front page. It is not a product repository, and it has no `ROADMAP.md`.
+
+## This repository
+
+- The public page is [`profile/README.md`](profile/README.md).
+- Keep the tagline: **Open-source tools for making things. Useful on their own, better together.**
+- Keep the existing visual identity in [`assets/identity/`](assets/identity/).
+- Describe Jupiter Mission as an independent Rust ecosystem of libraries, tools and extensions.
+- Keep the Build and Work groups, and honest product statuses.
+- Link only publicly accessible repositories. Do not add broken links to private ones.
+- Keep Blutto marked as planned until a repository exists.
+- Tenrin Linux is an adopter, not a Jupiter Mission product or a requirement.
+- This repository stays private until Finn gives separate approval to make it public.
+
+## Rules
+
+- Preserve approved product names, terminology, identity and scope.
+- Distinguish implemented, verified, unverified and planned functionality.
+- Never present a planned feature as working.
+- Do not publish private handovers or retired strategic ideas as current direction.
+- Protect experimental branches, uncommitted work and existing test evidence.
+- Run documentation checks locally. Do not add or trigger GitHub Actions unless Finn asks.
+- Obtain Finn's explicit approval before merging, changing visibility, or expanding scope.
