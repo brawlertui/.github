@@ -9,16 +9,26 @@
 
 Open-source tools for making things. Useful on their own, better together.
 
-Build an app for the terminal or the desktop, with the same look and the same controls. Use one tool, use them all, or take one apart to see how it works.
+Six Rust tools, each with its own job. Use one, or combine them. A command-line tool, a terminal app and a desktop app can share behaviour without sharing a look.
+
+### Build
 
 | Project | What it is | Status |
 | --- | --- | --- |
+| **Blutto** | A framework for command-line tools | Planned |
 | **Gristle** | A terminal application framework | Early code |
-| **Rumble** | An interface toolkit, for fast apps, bars and pop-ups | Early code |
-| **Ruckus** | A terminal emulator | Planned |
-| **Domino** | A dashboard for your terminal: your projects, what changed, and whether it's saved | Planned |
-| **Strider** | One place to see your open terminals and coding agents, and jump to the right one | Planned |
+| **Rumble** | A native graphical interface toolkit for Wayland | Early code |
 
-They're for anyone to use, in any project. [Tenrin Linux](https://github.com/tenrinlinux/tenrin-linux) is being built with them.
+### Work
 
-There's nothing to download yet. Names may change before a project's first release.
+| Project | What it is | Status |
+| --- | --- | --- |
+| **Ruckus** | A terminal emulator | Early code |
+| **Domino** | A dashboard for projects and Git status | Planning |
+| **Strider** | A manager for terminal sessions, workspaces and coding agents | Planning |
+
+Each product is meant to be useful on its own. Combining them is optional. [Tenrin Linux](https://github.com/tenrinlinux/tenrin-linux) is being built with them. Tenrin is an adopter, not a requirement.
+
+Rumble currently uses Gristle. Making Rumble usable without Gristle is planned work.
+
+There's nothing to download yet.
