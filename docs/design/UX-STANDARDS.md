@@ -16,7 +16,7 @@ See the [design documentation index](README.md).
 | Notification | Important event or action needing attention | Deliver independently of any open HUD; respect interruption preferences for routine events and provide a safe route for critical warnings and confirmations |
 | Web | Reading and public documentation | Semantic HTML, clear links, mobile/desktop support, readable without scripted decoration |
 
-Prefer a single validated operation model with multiple presentation surfaces when there is real shared behaviour. A HUD must not own system metric collection; it consumes a data provider. A CLI must not require a compositor, a TUI must not require Ruckus, a Gristle app must not require Starfield.
+Prefer a single validated operation model with multiple presentation surfaces when there is real shared behaviour. A HUD must not own system metric collection; it consumes a data provider. A CLI must not require a compositor, a TUI must not require Ruckus, a Gristle app must not require a particular desktop.
 
 For barless adopters, do not recreate every former bar widget. Use an existing CLI, TUI or HUD route where it meets the task; add an interface only for a real gap. A drop-down terminal console is a potential quick route to the shell and ordinary TUIs, not a replacement shell or a requirement on a TUI application. Keep independent launch and text-console recovery. Discoverable keyboard routes for system controls and accessibility remain necessary even when the bar is absent.
 
@@ -33,7 +33,7 @@ For barless adopters, do not recreate every former bar widget. Use an existing C
 | Quit | Explicit documented action; Ctrl+C for an interruptible CLI, not an implicit destructive operation |
 | Commands | Searchable action list with the actual effective shortcut |
 
-These are candidate defaults, not permission to change existing shortcuts. Confirm the owning application's conventions, compositor bindings, terminal protocols and editor conflicts. For modes, indicate mode visibly and provide a predictable return path. Don't bind navigation letters while a text field has focus. Never steal normal application typing to navigate Starfield.
+These are candidate defaults, not permission to change existing shortcuts. Confirm the owning application's conventions, compositor bindings, terminal protocols and editor conflicts. For modes, indicate mode visibly and provide a predictable return path. Don't bind navigation letters while a text field has focus. Never steal normal application typing for workspace navigation.
 
 A short key-hint strip is useful for unfamiliar operations. Hide redundant hints when the task is obvious. Always provide discoverability for essential controls.
 

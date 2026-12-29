@@ -4,7 +4,7 @@
 
 See the [design documentation index](README.md).
 
-This is a shared direction for the ecosystem, **including Tenrin itself**, not merely a theme for individual applications. The design direction draws on the industrial computer screens of *Alien*, the analytical displays of *Blade Runner*, the vector instrumentation of *Star Wars*, and the practical terminal interfaces enabled by Ratatui. The desired result is original Rust software that feels like an instrument: responsive, precise, atmospheric, purposeful and keyboard-first.
+This is a shared, optional design language for Jupiter Mission tools and adopters, not merely a theme for individual applications. The design direction draws on the industrial computer screens of *Alien*, the analytical displays of *Blade Runner*, the vector instrumentation of *Star Wars*, and the practical terminal interfaces enabled by Ratatui. The desired result is original Rust software that feels like an instrument: responsive, precise, atmospheric, purposeful and keyboard-first.
 
 Take inspiration from design principles, not from exact movie screens, trademarks, fictional interfaces, characters, layouts, artwork, logos or sounds. Do not recreate a particular film prop or another product's interface. Develop a recognisable original vocabulary.
 
@@ -36,14 +36,14 @@ These are influences, not forks, dependencies or feature promises. Credit upstre
 4. **HUDs on demand.** Status and quick actions appear when useful and disappear when finished. A bar or persistent panel is optional and justified by a task.
 5. **Instrument, not decoration.** Every meter, graph, line, alert and label must convey something meaningful. Decorative artwork belongs in deliberate artwork surfaces, not in the way of work.
 6. **Truthful state.** A connection, meter, progress indicator, process, agent or repository status reflects measured or explicitly declared state. Unknown is not zero; disconnected is not failed; pending is not complete.
-7. **Independent products, coherent family.** Jupiter Mission libraries remain independently useful and customisable. Tenrin and Starfield adopt a coherent visual and interaction language; they do not mandate the same look in all third-party apps.
+7. **Independent products, coherent family.** Jupiter Mission libraries remain independently useful and customisable. Adopters may apply a coherent visual and interaction language without mandating the same look in third-party apps.
 8. **Rust-first and practical.** Keep proven foundations (Linux, Wayland, Ratatui, established upstream crates) where appropriate. Reusable first-party capabilities belong in Jupiter Mission. Adopt them only after working evidence, not a promise of future compatibility.
 
 ### Brand and product expression
 
 Jupiter Mission's existing identity, product names and public tagline stay intact: **Open-source tools for making things. Useful on their own, better together.** The shared visual language belongs in structure, typography, precise geometry, purposeful data and consistent interaction rather than a mandatory palette or common chrome. Each product remains independently useful and recognisable. Preserve the identity masters; do not substitute typed wordmarks or redesign logos as part of an interface change.
 
-Tenrin retains its own identity; Starfield is its intended long-term desktop direction, not the current working session. The intended Starfield experience is barless: information on demand rather than a permanent top bar or a replacement status strip. A keyboard-accessible drop-down terminal console is a future interaction option for CLI and TUI work; on-demand HUDs serve quick checks and native interfaces serve tasks that benefit from pixels. Keep ordinary application windows and safe compatibility paths. The current barless Hyprland trial is transitional and governed by Tenrin's roadmap. Do not use this design profile to authorise a compositor or service replacement.
+Adopters own their desktop layout, distribution policy, system controls and branding. Tenrin and Starfield are independent adopter projects, not Jupiter Mission products. Barless and spatial environments can use the same reusable components as ordinary desktops. Product-specific choices about a drop-down console, workspace layout, session changes and deployment belong to the respective product documentation. This profile does not authorise compositor or service replacement.
 
 ### Themes are subordinate to the design
 
@@ -53,9 +53,7 @@ This is direction to evaluate the theme strategy, not permission to remove insta
 
 ## Product boundaries
 
-Jupiter Mission is an independent Rust ecosystem. This profile is for original instrumentation-style interfaces: coherent first-party examples, not mandatory styling for downstream users. Tenrin Linux is an independent adopter, not a requirement or a Jupiter Mission product. Starfield DE is a proposed separate Arch Linux spatial desktop; reusable first-party components it needs belong in Jupiter Mission. Phospher is an independent terminal-inspired publishing tool. Neither is required by the toolkit.
-
-Tenrin should apply the same design language across CLI/TUI/HUD and native system surfaces, not merely theme individual widgets. Respect product-specific identity, existing user configurations and working system services until separately reviewed replacements are ready. Theme retention is not a permanent design constraint, but removal or migration requires an explicit decision and safe recovery.
+Jupiter Mission is an independent Rust ecosystem. This profile is for original instrumentation-style interfaces: coherent first-party examples, not mandatory styling for downstream users. Tenrin Linux, Starfield and Phospher are independent adopters. Reusable first-party capabilities belong here; adopter-specific application behaviour, architectural choices and product identity stay with each adopter. Respect current configurations and system services until a separately reviewed replacement is ready. Theme removal or migration requires an explicit decision and safe recovery.
 
 ## Project responsibilities
 

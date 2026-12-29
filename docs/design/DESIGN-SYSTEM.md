@@ -14,7 +14,7 @@ Sharp rectangular framing, aligned labels, restrained separators and consistent 
 | Spacing | 1 cell inner gap; 2 for group separation where space allows | Proposed 4/8/12/16/24/32 scale | Content-driven spacing, usually 8/16/24 |
 | Border | Single line or ASCII fallback | Usually 1 logical px; test pixel alignment | Thin, restrained or none |
 | Radius | Square geometry | Square first-party default; brand art may differ | Respect product identity; no rounded-card clutter |
-| Text | Terminal font and user's size | Legible technical face; use mono for data | Phospher's approved VT323 treatment; normal reading comfort over density |
+| Text | Terminal font and user's size | Legible technical face; use mono for data | Product-approved typography; normal reading comfort over density |
 | Target | Keyboard focus first; adequate row selection | Generous interactive hit area; aim for at least 44 logical px for touch-oriented controls and 24 minimum where appropriate | Comfortable keyboard/pointer targets; allow zoom |
 
 Density modes are optional. A compact inspector may display more data than a narrow HUD, but must not sacrifice legibility. Design at the smallest supported size first. Collapse less important panels, use explicit scrolling, and preserve the primary action; never clip the label or hide the focus indicator. No fixed pixel layout that fails when fonts scale.

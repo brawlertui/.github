@@ -12,11 +12,11 @@ The goal is a real component library, not a list of widgets promised for a singl
 | Navigation | command palette, tabs, breadcrumbs, inspectors, selection and search | Gristle and Rumble, after reliable focus/input |
 | Telemetry | meter, segmented bar, numeric tile, status row, progress, sparkline, time-series plot, radial gauge, histogram | Existing Rumble meter/HUD is a reference; extend after actual clients require it |
 | Data | tables, sortable rows, log viewer, tree, filter, timeline | Domino and other clients drive reusable controls |
-| Spatial | node, connector, viewport, map, radial/orbital view, radar-style plot, wireframe, topology, treemap | Gristle character-based drawing where useful; Rumble future native scene/canvas work; Starfield owns layout policy and graph meaning |
+| Spatial | node, connector, viewport, map, radial/orbital view, radar-style plot, wireframe, topology, treemap | Gristle character-based drawing where useful; Rumble future native scene/canvas work; adopting workspaces own layout policy and graph meaning |
 | Media | image picker, pixel/ASCII artwork, waveform, spectrum, spectrogram, optional visualiser | Existing picker where applicable; new work bounded by actual data sources |
 | Feedback | tooltips, messages, confirmations, loading, errors, alerts | Shared semantics; surface-specific rendering |
-| System | system HUD, network/audio/power controls, launchers | Tenrin owns policy and providers; Jupiter Mission renders reusable components |
-| Website | command links, article navigation, project chooser, accessible visual art | Phospher retains separate web rendering and publishing workflow |
+| System | system HUD, network/audio/power controls, launchers | The distribution or adopter owns policy and providers; Jupiter Mission renders reusable components |
+| Website | command links, article navigation, project chooser, accessible visual art | Separate web products own rendering and publishing workflow |
 
 ### Candidate application families
 
@@ -30,7 +30,7 @@ These are examples of tasks, not commitments to new binaries or repositories. Ev
 | Development | Project/Git inspector, build logs and session overview with read-only data initially |
 | Creative and analytical | Media browsing, pixel/vector drawing, system or audio waveforms, network topology and scientific plots; explicit real data or labelled fictional fixtures |
 
-Tenrin owns its system policy and providers; shared UI capabilities can live in Jupiter Mission when justified. Preserve current Linux backends and do not change package or service dependencies simply to match a visual reference.
+Adopters own their system policy and providers; shared UI capabilities can live in Jupiter Mission when justified. Preserve current Linux backends and do not change package or service dependencies simply to match a visual reference.
 
 ### Component spec template (copy into a product repo when implementing)
 
