@@ -23,6 +23,9 @@ Every new first-party screen or reusable control should have a concise spec and 
 | Safety | No implicit publish/push/delete/privilege; no sensitive values in screenshots or logs |
 | Visual regression | Deterministic fixtures, reference screenshots and meaningful differences; real display verification |
 | Fallback | Plain CLI/text, no layer-shell or graphics extension, existing session remains available |
+| Display effects (if proposed) | Clear mode and effects-off baseline, same readability/input, measured redraw and resource cost; no effects on trusted security surfaces |
+| Barless session (if proposed) | Essential actions discoverable, notification and critical warning delivery with HUD closed and Do Not Disturb enabled, durable confirmation route, recovery from text console |
+| Connected instruments (if proposed) | Real provider identity and state, explicit permissions, disconnected fallback, no inferred process survival or private data disclosure |
 
 Use representative laptop hardware for daily-use checks, not as the only supported hardware. Existing roadmap evidence is not replaced by a screenshot. Record version, commit, compositor, hardware/VM, scaling and known untested cases. Keep performance targets provisional until measurements exist; hidden HUDs should not maintain rendering-only activity.
 

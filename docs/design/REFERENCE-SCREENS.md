@@ -4,7 +4,7 @@
 
 See the [design documentation index](README.md).
 
-### Tenrin — quick System HUD
+### Reusable quick System HUD
 
 ```text
 ┌─ SYSTEM STATUS ───────────────────────┐
@@ -42,14 +42,31 @@ Wireframe only; sample values are fictional. No CPU/temp field should be added t
 
 Illustrative states, not live Git facts. Separate staged, unstaged, untracked, ahead/behind, unknown remote, unsaved editor state and backup status. Not all providers can detect each; show unavailable as appropriate. Keep first release read-only.
 
-### Starfield — focus and constellation views
+### Terminal instrument — network inspection
 
 ```text
-STARFIELD OVERVIEW                PHOSPHER / CONSTELLATION
-  [Tenrin]  [Jupiter Mission]      [Editor] ─ [Build log]
-     [Phospher] [Home server]           │          │
++-- NETWORK ---------------------------------------+
+| Wireless: enabled     Connection: Home           |
+| Signal: 75%           Updated: 2s ago             |
+|                                                   |
+| > Home                Connected        75%        |
+|   Other network       Available        52%        |
+|   Saved connection    Not in range      --        |
+|                                                   |
+| Up/Down Navigate  Enter Inspect  Esc Back          |
++---------------------------------------------------+
+```
+
+Illustrative data and layout, not a working application or a new requirement to replace the existing network service. Prefer explicit state and a text fallback; a quick connection check can use the existing System HUD, while a sustained task may use a TUI. A terminal may gain optional image or native graphical regions only through separately verified capabilities.
+
+### Workspace overview — generic component specimen
+
+```text
+WORKSPACE OVERVIEW                PROJECT / CONNECTIONS
+  [Project A]  [Project B]         [Editor] ─ [Build log]
+     [Writing] [Monitoring]            │          │
                                        [Preview] [Git]
-FOCUS / PHOSPHER
+FOCUS / PROJECT
 ┌─ EDITOR ───────────────┬─ BUILD ───────────────────┐
 │ Markdown article       │ $ phospher check         │
 │                        │ Validation passed        │
@@ -58,8 +75,8 @@ FOCUS / PHOSPHER
 └────────────────────────┴───────────────────────────┘
 ```
 
-The overview is for orientation, not for everyday typing. Display real connections only, and make them textual/navigable too. Use an explicit scope switch and never overlay graph lines on working text. Terminal embedding, typed event connections, native preview nodes and persistent sessions are future capabilities, subject to their own proofs. A saved layout does not imply that a process is still alive.
+The overview is for orientation, not for everyday typing. Adopters own workspace policy and choose what persists; the overview must not obscure normal application input. Display real connections only, and make them textual/navigable too. Use an explicit scope switch and never overlay graph lines on working text. Terminal embedding, typed event connections, native preview nodes and persistent sessions are future capabilities, subject to their own proofs. A saved layout does not imply that a process is still alive.
 
-### Phospher — writing and publishing
+### Publishing inspector — generic component example
 
-Continue the existing website aesthetic and safe reviewed-publication flow. An optional future Gristle writing interface or Rumble HUD may show validation, changed pages, privacy status and frozen review identity; it must not bypass approval. The browser's public page is for visitors reading content, not for displaying the entire underlying toolchain. Frater can remain an Easter egg or small footer mark rather than a required motif across all software.
+A Gristle inspector or Rumble HUD may show validation outcomes, changed pages, privacy status and review identity, when a consuming publishing tool provides those facts. Do not bypass owner approval. A public website is for visitors reading content; its publishing tools and product identity remain separate.
