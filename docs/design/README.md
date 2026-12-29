@@ -1,0 +1,26 @@
+# Shared design documentation
+
+**Status:** Proposed design profile, 29 December 2026. All implementation work remains subject to the relevant product roadmap and independent review.
+
+Original, functional retro-futuristic interfaces for Rust tools: readable terminal applications, native panels and contextual HUDs. Jupiter Mission remains a toolkit of independent products. Adopters can use, customise or replace this profile.
+
+| Document | Purpose |
+|---|---|
+| [Creative direction](CREATIVE-DIRECTION.md) | Visual principles, product boundaries and the role of themes |
+| [Design system](DESIGN-SYSTEM.md) | Geometry, typography, semantic colour tokens and motion |
+| [UX standards](UX-STANDARDS.md) | Keyboard interaction, surface selection, HUD lifecycle and accessibility |
+| [Component catalogue](COMPONENT-CATALOGUE.md) | Proposed reusable components and a component specification template |
+| [Reference screens](REFERENCE-SCREENS.md) | Original illustrative text wireframes with fictional data |
+| [Design review checklist](REVIEW-CHECKLIST.md) | Acceptance criteria, test evidence and review gates |
+
+## Adoption and governance
+
+- Use existing roadmap and product design documentation as the source of implementation scope and evidence.
+- Keep independent tools independent. Share semantic behaviour without requiring identical layouts or runtime dependencies.
+- Adopt the profile one working surface at a time. Do not replace existing configuration, branding, system services or themes without review and a recovery path.
+- Add reusable capabilities where actual clients need them; do not promise a new crate or a release merely because a component is listed.
+- Use actual measurements and verified provider capabilities. All reference screen data is fictional.
+- New product-specific design documents can reference this index and explain justified exceptions; do not duplicate the entire shared standard.
+- Do not enable CI, merge or release as a consequence of a design-only change.
+
+The public project roadmaps for [Gristle](https://github.com/jupitermission/gristle/blob/main/ROADMAP.md) and [Rumble](https://github.com/jupitermission/rumble/blob/main/ROADMAP.md), and the [Tenrin roadmap](https://github.com/tenrinlinux/tenrin-linux/blob/main/docs/ROADMAP.md), inform the boundaries of this profile. This is not a substitute for those roadmaps or a certificate of accessibility or implementation completeness.
