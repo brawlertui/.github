@@ -2,7 +2,7 @@
 
 **Status:** Proposed design profile, 29 December 2026. All implementation work remains subject to the relevant product roadmap and independent review.
 
-Original, functional retro-futuristic interfaces for Rust tools: readable terminal applications, native panels and contextual HUDs. Jupiter Mission remains a toolkit of independent products. Adopters can use, customise or replace this profile.
+Original, functional retro-futuristic interfaces for Rust tools: readable terminal applications, native panels, contextual HUDs and programmable instruments. This profile describes a design language, not a replacement for product identities or a new engineering roadmap. Jupiter Mission remains a toolkit of independent products. Adopters can use, customise or replace this profile.
 
 | Document | Purpose |
 |---|---|

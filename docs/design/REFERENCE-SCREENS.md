@@ -42,6 +42,23 @@ Wireframe only; sample values are fictional. No CPU/temp field should be added t
 
 Illustrative states, not live Git facts. Separate staged, unstaged, untracked, ahead/behind, unknown remote, unsaved editor state and backup status. Not all providers can detect each; show unavailable as appropriate. Keep first release read-only.
 
+### Terminal instrument — network inspection
+
+```text
++-- NETWORK ---------------------------------------+
+| Wireless: enabled     Connection: Home           |
+| Signal: 75%           Updated: 2s ago             |
+|                                                   |
+| > Home                Connected        75%        |
+|   Other network       Available        52%        |
+|   Saved connection    Not in range      --        |
+|                                                   |
+| Up/Down Navigate  Enter Inspect  Esc Back          |
++---------------------------------------------------+
+```
+
+Illustrative data and layout, not a working application or a new requirement to replace the existing network service. Prefer explicit state and a text fallback; a quick connection check can use the existing System HUD, while a sustained task may use a TUI. A terminal may gain optional image or native graphical regions only through separately verified capabilities.
+
 ### Starfield — focus and constellation views
 
 ```text
@@ -58,7 +75,7 @@ FOCUS / PHOSPHER
 └────────────────────────┴───────────────────────────┘
 ```
 
-The overview is for orientation, not for everyday typing. Display real connections only, and make them textual/navigable too. Use an explicit scope switch and never overlay graph lines on working text. Terminal embedding, typed event connections, native preview nodes and persistent sessions are future capabilities, subject to their own proofs. A saved layout does not imply that a process is still alive.
+The overview is for orientation, not for everyday typing. Normal focused work has no permanent top bar; a future drop-down console, separate on-demand HUD and intentional inspection workspace offer different routes to the same instruments. Display real connections only, and make them textual/navigable too. Use an explicit scope switch and never overlay graph lines on working text. Terminal embedding, typed event connections, native preview nodes and persistent sessions are future capabilities, subject to their own proofs. A saved layout does not imply that a process is still alive.
 
 ### Phospher — writing and publishing
 
