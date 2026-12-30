@@ -30,6 +30,8 @@ Approved on 30 December 2026. A priority sets the direction for a project. It do
 
 **Further acquisitions are paused.** No more projects will be forked or adopted until the pause is lifted.
 
+**Gristle is now frozen,** so the RxTUI comparison above and in the triage table is a past decision, not active work. Any evaluation or port needs its own use case, separate approval and the [adoption gates](#adoption-gates). Bruiser and Brawl must stay free of Ratatui, so code that depends on Ratatui cannot move into them.
+
 ## Verified inventory
 
 GitHub repository and branch metadata confirm that all eight are public forks with the default-branch commit matching the original upstream default branch at the time of review. Licence files and selected manifests were inspected at the linked commit. This is not a complete history, dependency licence or security audit.
@@ -70,7 +72,7 @@ The dispositions below follow the approved priorities. No development has starte
 - Plutonem: retrieved four C files and header at baseline; compiled each with GCC 14.2.0 `-Wall -Wextra -Werror -O3 -c`; archived objects with `ar rcs libpluto.a`. Passed. No examples or terminal runtime executed.
 - Barva: Python 3.12.16 AST parsing of all 20 tracked Python files in isolated scratch directory passed. No imports, dependencies, package installation or runtime tests.
 - Rust/Cargo, Zig, Gitleaks unavailable in review environment. Full repository checkout was unavailable (Git HTTPS certificate verification failed). No TLS bypass. No Rust or Zig builds/tests, full dependency advisory scan, secret scan, runtime compatibility or full file-by-file audit performed. Unknown is not pass.
-- Inherited workflows exist in Prise, Tmmpr, Comfy and Emo-Audio. Check Actions settings before future pushes in those forks; do not enable or trigger workflows without approval. No fork source, workflow, repository settings, package or release changed during this review.
+- Inherited workflows exist in Prise, Tmmpr, Comfy and Emo-Audio. Since 30 December 2026, GitHub Actions is switched off in all eight forks, with their workflow files unchanged. Check that setting before future pushes; do not enable or trigger workflows without approval. No fork source, workflow, repository settings, package or release changed during this review.
 
 ## Outstanding verification
 
