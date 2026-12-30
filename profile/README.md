@@ -31,4 +31,6 @@ Each product is meant to be useful on its own. Combining them is optional. [Tenr
 
 Rumble currently uses Gristle. Making Rumble usable without Gristle is planned work.
 
+The organisation also keeps [preservation forks](https://github.com/jupitermission/.github/blob/main/docs/ADOPTION-REGISTER.md) of eight open-source projects by other people. They keep their original authors, history and licences, and are not Jupiter Mission products.
+
 There's nothing to download yet.

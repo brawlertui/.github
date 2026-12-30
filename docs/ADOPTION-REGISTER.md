@@ -47,6 +47,8 @@ GitHub repository and branch metadata confirm that all eight are public forks wi
 
 Comfy's README explicitly describes discontinuation, although GitHub currently reports the repository as not archived. Eqdraw's upstream is not archived and metadata reports a push on 30 December 2026; treat it as a potentially active upstream, not an abandoned project. RxTUI's manifest refers to microsandbox/rxtui; verify the canonical successor before making changes. No exhaustive successor search was completed. Preserve attribution, copyright, licence files and history; audit individual files, third-party assets and dependencies before copying or distributing. Dual-licence files for [Emo-Audio](https://github.com/jupitermission/emo-audio/blob/95e3f6b5ac6d3e8a476bd69bccaac993a7ee85f2/LICENSE-APACHE) and [Comfy](https://github.com/jupitermission/comfy/blob/31aa6efce135ec3d8feeb8b1b2483f2c0e915d12/LICENSE-APACHE) are present.
 
+**Eqdraw attribution is unresolved.** Its MIT licence says "Copyright (c) 2025" and names no copyright holder. Its manifest credits "eqdraw contributors". Keep the notice exactly as it is and credit the upstream repository. Do not reuse its code elsewhere until the copyright holder is confirmed.
+
 ## Technical triage
 
 The dispositions below follow the approved priorities. No development has started, and all eight repositories are still unmodified forks. Maintenance estimates and candidate components are initial assessments, not commitments.
@@ -69,6 +71,29 @@ The dispositions below follow the approved priorities. No development has starte
 - Barva: Python 3.12.16 AST parsing of all 20 tracked Python files in isolated scratch directory passed. No imports, dependencies, package installation or runtime tests.
 - Rust/Cargo, Zig, Gitleaks unavailable in review environment. Full repository checkout was unavailable (Git HTTPS certificate verification failed). No TLS bypass. No Rust or Zig builds/tests, full dependency advisory scan, secret scan, runtime compatibility or full file-by-file audit performed. Unknown is not pass.
 - Inherited workflows exist in Prise, Tmmpr, Comfy and Emo-Audio. Check Actions settings before future pushes in those forks; do not enable or trigger workflows without approval. No fork source, workflow, repository settings, package or release changed during this review.
+
+## Outstanding verification
+
+Rechecked on 30 December 2026: every fork's default branch still matches its upstream and the recorded baseline commit, and no workflow has run in any fork. Everything below is still to do. Until a check has passed, treat its result as unknown.
+
+For all eight forks:
+
+- [ ] Secret scan of the full history
+- [ ] Licence check of dependencies, bundled assets and fonts
+- [ ] Security advisory check of dependencies
+- [ ] Search for a maintained successor
+- [ ] Review of inherited workflows before any push
+
+| Fork | Still to verify |
+| --- | --- |
+| Prise | Zig build and tests; socket permissions, message size limits and process handling |
+| Tmmpr | Locked Rust build and tests; coordinate limits, malformed files and safe saving |
+| RxTUI | Canonical upstream, because its manifest names a different repository; pinned dependencies, build and tests; terminal recovery |
+| Plutonem | Runtime tests, memory bounds and terminal reset. Strict compilation of the C files has passed |
+| Eqdraw | Copyright holder; locked Rust build and tests; parser and numeric limits. Upstream may be active |
+| Emo-Audio | Rust build and tests with pinned dependencies; empty and invalid input; numerical accuracy |
+| Comfy | Locked Rust build and tests; native Wayland support; bundled assets |
+| Barva | Runtime tests with safe stand-ins for audio and terminals; writes to other terminals and the keyboard light. A syntax check has passed |
 
 ## Adoption gates
 
