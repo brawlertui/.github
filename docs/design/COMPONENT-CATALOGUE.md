@@ -1,6 +1,6 @@
 # Component catalogue
 
-**Status:** Proposed first-party design profile, pending review. This is not a product release commitment or a claim that the described components exist. Jupiter Mission's tools remain independent, customisable and useful with other visual styles.
+**Status:** Approved guidelines, 30 December 2026. They guide the projects in this ecosystem and are not mandatory for third-party developers. Approval is not a release commitment or a claim that the described components exist. Anything still called a candidate or proposed remains open. Jupiter Mission's tools stay independent, customisable and useful with other visual styles.
 
 See the [design documentation index](README.md).
 
@@ -8,11 +8,11 @@ The goal is a real component library, not a list of widgets promised for a singl
 
 | Family | Components | Ownership / stage |
 |---|---|---|
-| Foundations | Text, lists, inputs, buttons, switches, sliders, key hints, panels | Gristle gallery (existing foundations); Rumble native counterparts as justified |
-| Navigation | command palette, tabs, breadcrumbs, inspectors, selection and search | Gristle and Rumble, after reliable focus/input |
+| Foundations | Text, lists, inputs, buttons, switches, sliders, key hints, panels | Planned for Brawl, on Bruiser; Rumble native counterparts as justified. The frozen Gristle gallery is the existing reference |
+| Navigation | command palette, help view, tabs, breadcrumbs, inspectors, selection and search | Brawl and Rumble, after reliable focus/input |
 | Telemetry | meter, segmented bar, numeric tile, status row, progress, sparkline, time-series plot, radial gauge, histogram | Existing Rumble meter/HUD is a reference; extend after actual clients require it |
 | Data | tables, sortable rows, log viewer, tree, filter, timeline | Domino and other clients drive reusable controls |
-| Spatial | node, connector, viewport, map, radial/orbital view, radar-style plot, wireframe, topology, treemap | Gristle character-based drawing where useful; Rumble future native scene/canvas work; adopting workspaces own layout policy and graph meaning |
+| Spatial | node, connector, viewport, map, radial/orbital view, radar-style plot, wireframe, topology, treemap | Character-based drawing on Bruiser where useful; Rumble future native scene/canvas work; adopting workspaces own layout policy and graph meaning |
 | Media | image picker, pixel/ASCII artwork, waveform, spectrum, spectrogram, optional visualiser | Existing picker where applicable; new work bounded by actual data sources |
 | Feedback | tooltips, messages, confirmations, loading, errors, alerts | Shared semantics; surface-specific rendering |
 | System | system HUD, network/audio/power controls, launchers | The distribution or adopter owns policy and providers; Jupiter Mission renders reusable components |

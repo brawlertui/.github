@@ -1,6 +1,6 @@
 # Shared design documentation
 
-**Status:** Proposed design profile, 29 December 2026. All implementation work remains subject to the relevant product roadmap and independent review.
+**Status:** Approved guidelines, 30 December 2026. They guide the projects in this ecosystem and are not mandatory for third-party developers. Anything still called a candidate or proposed remains open. All implementation work remains subject to the relevant product roadmap and independent review.
 
 Original, functional retro-futuristic interfaces for Rust tools: readable terminal applications, native panels, contextual HUDs and programmable instruments. This profile owns the reusable design language, not individual adopters' desktop or distribution plans. Product-specific identity, layouts, system policy and engineering order belong to the respective product repositories. Jupiter Mission remains a toolkit of independent products. Adopters can use, customise or replace this profile.
 
@@ -23,4 +23,4 @@ Original, functional retro-futuristic interfaces for Rust tools: readable termin
 - New product-specific design documents can reference this index and explain justified exceptions; do not duplicate the entire shared standard.
 - Do not enable CI, merge or release as a consequence of a design-only change.
 
-The public project roadmaps for [Gristle](https://github.com/jupitermission/gristle/blob/main/ROADMAP.md) and [Rumble](https://github.com/jupitermission/rumble/blob/main/ROADMAP.md), and the [Tenrin roadmap](https://github.com/tenrinlinux/tenrin-linux/blob/main/docs/ROADMAP.md), inform the boundaries of this profile. This is not a substitute for those roadmaps or a certificate of accessibility or implementation completeness.
+The public project roadmaps for [Bruiser](https://github.com/jupitermission/bruiser/blob/main/ROADMAP.md) and [Rumble](https://github.com/jupitermission/rumble/blob/main/ROADMAP.md), and the [Tenrin roadmap](https://github.com/tenrinlinux/tenrin-linux/blob/main/docs/ROADMAP.md), inform the boundaries of this profile. This is not a substitute for those roadmaps or a certificate of accessibility or implementation completeness.

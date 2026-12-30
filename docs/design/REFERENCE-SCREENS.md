@@ -1,6 +1,6 @@
 # Reference screens
 
-**Status:** Proposed first-party design profile, pending review. This is not a product release commitment or a claim that the described components exist. Jupiter Mission's tools remain independent, customisable and useful with other visual styles.
+**Status:** Approved guidelines, 30 December 2026. They guide the projects in this ecosystem and are not mandatory for third-party developers. Approval is not a release commitment or a claim that the described components exist. Anything still called a candidate or proposed remains open. Jupiter Mission's tools stay independent, customisable and useful with other visual styles.
 
 See the [design documentation index](README.md).
 
@@ -15,11 +15,10 @@ See the [design documentation index](README.md).
 │ Network   Wi-Fi connected             │
 │ Temp      —    Unavailable            │
 │ Updated 2s ago                        │
-│ Esc Close                             │
 └───────────────────────────────────────┘
 ```
 
-Wireframe only; sample values are fictional. No CPU/temp field should be added to an actual release without a verified provider. The system HUD should remain a glance; details such as disks and interfaces can be opened through a separate inspector. Remove decorative ornaments before shrinking the text.
+Wireframe only; sample values are fictional. The HUD's keys are listed in a separate help view, not on the HUD. No CPU/temp field should be added to an actual release without a verified provider. The system HUD should remain a glance; details such as disks and interfaces can be opened through a separate inspector. Remove decorative ornaments before shrinking the text.
 
 ### Domino — repository command centre
 
@@ -79,4 +78,4 @@ The overview is for orientation, not for everyday typing. Adopters own workspace
 
 ### Publishing inspector — generic component example
 
-A Gristle inspector or Rumble HUD may show validation outcomes, changed pages, privacy status and review identity, when a consuming publishing tool provides those facts. Do not bypass owner approval. A public website is for visitors reading content; its publishing tools and product identity remain separate.
+A terminal inspector or Rumble HUD may show validation outcomes, changed pages, privacy status and review identity, when a consuming publishing tool provides those facts. Do not bypass owner approval. A public website is for visitors reading content; its publishing tools and product identity remain separate.
