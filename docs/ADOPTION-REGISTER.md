@@ -4,6 +4,18 @@ Baseline review: 30 December 2026. This register covers preservation forks, not 
 
 Jupiter Mission is an independent, general-purpose ecosystem. Anyone may use its components independently. Adoption is motivated by useful software, not by a requirement to use Tenrin or Starfield. No fork is a mandatory dependency of another project.
 
+## Adoption principles
+
+These principles are permanent and apply to every project in this register.
+
+- All actively developed Jupiter Mission libraries and applications should be Rust-native.
+- Non-Rust preservation forks retain their original source, history and licences.
+- Useful non-Rust components may be selectively ported to Rust following technical and licensing review.
+- Prefer safe Rust and permit established non-Rust dependencies where technically justified.
+- Preserve original authorship, copyright notices, attribution and applicable licensing obligations.
+
+Prise remains architecture research only. Plutonem is a candidate for Rust-native terminal graphics. Barva remains a preservation fork.
+
 ## Approved priorities
 
 Approved on 30 December 2026. A priority sets the direction for a project. It does not mean that work has started, that the code has passed its checks, or that the project is supported.
