@@ -9,14 +9,15 @@
 
 Open-source tools for making things. Useful on their own, better together.
 
-Jupiter Mission is an independent Rust ecosystem of libraries, tools and extensions. Each product has its own job. Use one, or combine them. A command-line tool, a terminal app and a desktop app can share behaviour without sharing a look.
+Jupiter Mission is an independent, library-first Rust ecosystem of libraries, tools and desktop software. Each product has its own job. Use one, or combine them. A command-line tool, a terminal app and a desktop app can share behaviour without sharing a look.
 
 ### Build
 
 | Project | What it is | Status |
 | --- | --- | --- |
 | **Blutto** | A framework for command-line tools | Planned |
-| [**Gristle**](https://github.com/jupitermission/gristle) | A terminal application framework | Early code |
+| [**Bruiser**](https://github.com/jupitermission/bruiser) | Independent immediate-mode terminal UI core | Phase 1, unreleased |
+| **Brawl** | Widgets, components and themes built on Bruiser | Planned |
 | [**Rumble**](https://github.com/jupitermission/rumble) | A native graphical interface toolkit for Wayland, with a standalone HUD runner | Early code |
 
 ### Work
@@ -24,12 +25,13 @@ Jupiter Mission is an independent Rust ecosystem of libraries, tools and extensi
 | Project | What it is | Status |
 | --- | --- | --- |
 | **Ruckus** | A Wayland terminal emulator | Early code |
-| **Domino** | A dashboard for projects and Git status | Planning |
-| **Strider** | Session and workspace management | Planning |
+| [**Starfield**](https://github.com/starfield-de) | Terminal-centred desktop environment | Early development |
+| **Domino** | A dashboard for projects and Git status | Paused |
+| **Strider** | Session and workspace management | Paused |
 
-Each product is meant to be useful on its own. Combining them is optional. [Tenrin Linux](https://github.com/tenrinlinux/tenrin-linux) is being built with them. Tenrin is an adopter, not a requirement.
+Each product is meant to be useful on its own. Combining them is optional. Ratatui is an architectural reference for Bruiser and Brawl, not a dependency; the libraries own their API and implementation. Starfield consumes independently useful tools and retains its own identity.
 
-Rumble currently uses Gristle. Making Rumble usable without Gristle is planned work.
+[Gristle](https://github.com/jupitermission/gristle) is frozen legacy work. Rumble still uses it until a reviewed migration replaces that dependency. Ruckus and Rumble evolve in response to real needs. Tenrin Linux is a legacy adopter, not a requirement.
 
 The organisation also keeps [preservation forks](https://github.com/jupitermission/.github/blob/main/docs/ADOPTION-REGISTER.md) of eight open-source projects by other people. They keep their original authors, history and licences, and are not Jupiter Mission products.
 
