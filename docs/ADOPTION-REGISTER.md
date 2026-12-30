@@ -4,6 +4,20 @@ Baseline review: 30 December 2026. This register covers preservation forks, not 
 
 Jupiter Mission is an independent, general-purpose ecosystem. Anyone may use its components independently. Adoption is motivated by useful software, not by a requirement to use Tenrin or Starfield. No fork is a mandatory dependency of another project.
 
+## Approved priorities
+
+Approved on 30 December 2026. A priority sets the direction for a project. It does not mean that work has started, that the code has passed its checks, or that the project is supported.
+
+| Project | Approved priority | What that means |
+| --- | --- | --- |
+| Prise | Architecture research | Study the design and record the findings. No code adoption or dependency is planned. |
+| Plutonem | Reusable terminal graphics | Develop small drawing components that any terminal application could use. |
+| Tmmpr | Standalone application revival | Bring it back as an application in its own right, useful without any other project. |
+| RxTUI | Selective evaluation alongside Gristle | Compare individual ideas and components with Gristle. The two frameworks will not be merged. |
+| Eqdraw, Emo-Audio, Comfy, Barva | Preservation fork | Keep the code, history and licences available. No development is planned. |
+
+**Further acquisitions are paused.** No more projects will be forked or adopted until the pause is lifted.
+
 ## Verified inventory
 
 GitHub repository and branch metadata confirm that all eight are public forks with the default-branch commit matching the original upstream default branch at the time of review. Licence files and selected manifests were inspected at the linked commit. This is not a complete history, dependency licence or security audit.
@@ -23,18 +37,18 @@ Comfy's README explicitly describes discontinuation, although GitHub currently r
 
 ## Technical triage
 
-All dispositions below are proposals; all eight remain preservation forks.
+The dispositions below follow the approved priorities. No development has started, and all eight repositories are still unmodified forks. Maintenance estimates and candidate components are initial assessments, not commitments.
 
 | Project | Reviewed architecture and candidate components | Maintenance estimate / disposition | Required checks |
 | --- | --- | --- | --- |
-| Prise | Zig 0.15.2 minimum, pinned Ghostty/Vaxis/ZigLua/Zeit dependencies; server owns PTYs, client has surfaces, MessagePack RPC, replaceable Lua UI. `src/pty.zig`, `src/server.zig`, `src/rpc.zig`, `ARCHITECTURE.md`. | High: study session ownership, split/focus semantics, redraw and protocol design; reference first, not a required dependency. | Zig build/test in isolated environment; audit socket permissions, RPC bounds, PTY lifecycle and service installation scripts; no enable-service. |
-| Tmmpr | Rust 2024, Ratatui 0.30, crossterm 0.29, serde, tempfile. Public graph module currently exports a generic unsigned-coordinate Node; geometry, persistence and viewport live in app state. `src/graph/`, `src/states/map/`. | Medium: first standalone revival candidate, extract tested geometry/graph/viewport primitives only as justified. | Locked build/tests; validate coordinate overflow, clipping, malformed files, save/backup safety; no stable graph API claim. |
-| RxTUI | Rust workspace framework and proc macros; crossterm, optional Tokio/futures, retained render tree, messages/topics, focus, layout, components. `rxtui/lib/component.rs`, `rxtui/lib/render_tree/tree.rs`. No root lockfile in baseline. | Medium–high: compare with Gristle rather than merge competing frameworks. Consider optional independently usable components. | Verify canonical upstream, resolve/pin dependencies in scratch checkout, test macros, focus, Unicode/layout, terminal restoration and async cancellation. Preserve Apache notices. |
-| Plutonem | C library with Braille pixel bitmap, RGB averaging, terminal rendering and extension examples. `src/pluto.h`, `src/render.c`, `src/window.c`. | Low–medium: candidate for small Rust-native terminal graphics primitives. | Strict C compilation passed; runtime/tests outstanding. Resize uses unchecked ioctl and realloc results and dimension arithmetic; address allocation, bounds and terminal reset before exposing a safe API. |
-| Eqdraw | Rust 2024 workspace; minimum Rust 1.88. Dependency-free math core, ANSI terminal backend and TUI crates. `crates/eqdraw-core/src/plot/`, `crates/eqdraw-core/src/lib.rs`. | Low–medium for using existing math core; reference only pending upstream status, prefer upstream collaboration/dependency. | Locked workspace tests; parser depth, numeric limits and plot sampling budgets, malformed files, terminal recovery; confirm active upstream rather than duplicate work. |
-| Emo-Audio | Rust 2018, ndarray 0.15, rustfft 6.1; STFT, spectrogram, preemphasis and RMS/power actually exported; MFCCs listed as roadmap only. `src/stft.rs`, `src/metrics.rs`, `tests/equivalence.rs`. | Medium: reusable DSP candidate after baseline. | No lockfile; audit deps; unit tests and reference comparisons (integration test invokes Python data generator); cover empty input (power divides by sample count), invalid transform parameters and numerical accuracy. |
-| Comfy | Rust workspace with core, wgpu renderer, engine, demos. wgpu 0.19, winit 0.29, egui 0.26, numerous audio/graphics dependencies; rendering manifest explicitly enables X11. `comfy-core/Cargo.toml`, `comfy-wgpu/Cargo.toml`, `comfy/src/draw.rs`. | High: reference for 2D drawing and animation; defer whole-engine revival. | Locked workspace tests; assess dependency compatibility, native Wayland, GPU resources, bundled assets and fork-specific crates. |
-| Barva | Python package 0.7, NumPy, PulseAudio ctypes source, pytest/Hypothesis test dependencies; legacy C branch mentioned in README. `barva/visualizers/pulse.py`, `barva/sources/pulseaudio.py`. | Medium: keep separate under its GPL terms; no copying into permissive-only libraries without licence review. | All 20 Python source files parsed; no execution. All-terminal mode writes to accessible /dev/pts entries, keyboard mode writes a sysfs LED; PulseAudio failures/sink selection need review. Use scoped fake audio/terminal targets, reduced-motion option, no host-wide writes or flashing tests. |
+| Prise | Zig 0.15.2 minimum, pinned Ghostty/Vaxis/ZigLua/Zeit dependencies; server owns PTYs, client has surfaces, MessagePack RPC, replaceable Lua UI. `src/pty.zig`, `src/server.zig`, `src/rpc.zig`, `ARCHITECTURE.md`. | High. **Architecture research:** study session ownership, split/focus semantics, redraw and protocol design; not a required dependency. | Zig build/test in isolated environment; audit socket permissions, RPC bounds, PTY lifecycle and service installation scripts; no enable-service. |
+| Tmmpr | Rust 2024, Ratatui 0.30, crossterm 0.29, serde, tempfile. Public graph module currently exports a generic unsigned-coordinate Node; geometry, persistence and viewport live in app state. `src/graph/`, `src/states/map/`. | Medium. **Standalone application revival:** keep it useful on its own; extract tested geometry/graph/viewport primitives only as justified. | Locked build/tests; validate coordinate overflow, clipping, malformed files, save/backup safety; no stable graph API claim. |
+| RxTUI | Rust workspace framework and proc macros; crossterm, optional Tokio/futures, retained render tree, messages/topics, focus, layout, components. `rxtui/lib/component.rs`, `rxtui/lib/render_tree/tree.rs`. No root lockfile in baseline. | Medium–high. **Selective evaluation alongside Gristle:** compare rather than merge competing frameworks; consider optional independently usable components. | Verify canonical upstream, resolve/pin dependencies in scratch checkout, test macros, focus, Unicode/layout, terminal restoration and async cancellation. Preserve Apache notices. |
+| Plutonem | C library with Braille pixel bitmap, RGB averaging, terminal rendering and extension examples. `src/pluto.h`, `src/render.c`, `src/window.c`. | Low–medium. **Reusable terminal graphics:** small Rust-native drawing primitives, usable independently. | Strict C compilation passed; runtime/tests outstanding. Resize uses unchecked ioctl and realloc results and dimension arithmetic; address allocation, bounds and terminal reset before exposing a safe API. |
+| Eqdraw | Rust 2024 workspace; minimum Rust 1.88. Dependency-free math core, ANSI terminal backend and TUI crates. `crates/eqdraw-core/src/plot/`, `crates/eqdraw-core/src/lib.rs`. | Low–medium for using existing math core. **Preservation fork:** reference only; prefer upstream collaboration/dependency. | Locked workspace tests; parser depth, numeric limits and plot sampling budgets, malformed files, terminal recovery; confirm active upstream rather than duplicate work. |
+| Emo-Audio | Rust 2018, ndarray 0.15, rustfft 6.1; STFT, spectrogram, preemphasis and RMS/power actually exported; MFCCs listed as roadmap only. `src/stft.rs`, `src/metrics.rs`, `tests/equivalence.rs`. | Medium. **Preservation fork:** the DSP code could be reusable, but no work is planned. | No lockfile; audit deps; unit tests and reference comparisons (integration test invokes Python data generator); cover empty input (power divides by sample count), invalid transform parameters and numerical accuracy. |
+| Comfy | Rust workspace with core, wgpu renderer, engine, demos. wgpu 0.19, winit 0.29, egui 0.26, numerous audio/graphics dependencies; rendering manifest explicitly enables X11. `comfy-core/Cargo.toml`, `comfy-wgpu/Cargo.toml`, `comfy/src/draw.rs`. | High. **Preservation fork:** reference for 2D drawing and animation; no engine revival is planned. | Locked workspace tests; assess dependency compatibility, native Wayland, GPU resources, bundled assets and fork-specific crates. |
+| Barva | Python package 0.7, NumPy, PulseAudio ctypes source, pytest/Hypothesis test dependencies; legacy C branch mentioned in README. `barva/visualizers/pulse.py`, `barva/sources/pulseaudio.py`. | Medium. **Preservation fork:** keep separate under its GPL terms; no copying into permissive-only libraries without licence review. | All 20 Python source files parsed; no execution. All-terminal mode writes to accessible /dev/pts entries, keyboard mode writes a sysfs LED; PulseAudio failures/sink selection need review. Use scoped fake audio/terminal targets, reduced-motion option, no host-wide writes or flashing tests. |
 
 ## Baseline checks and limits
 
@@ -46,6 +60,8 @@ All dispositions below are proposals; all eight remain preservation forks.
 
 ## Adoption gates
 
+These gates apply before any code is adopted or any support is advertised, whatever a project's priority.
+
 1. Confirm canonical upstream/retirement and existing maintained successors; prefer contributing or consuming active upstream.
 2. Record immutable baseline, provenance and full licence inventory, including assets and dependencies; retain notices.
 3. Use isolated checkout and appropriate toolchain; inspect build scripts before running. No installation, services, host changes, or CI without approval.
@@ -53,10 +69,10 @@ All dispositions below are proposals; all eight remain preservation forks.
 5. Propose a narrow independent use case and maintenance owner. Choose standalone maintenance, compatible component extraction, or reference-only.
 6. Review a small PR before accepting or advertising support. Publish under a distinct available package identity if needed; do not imply control of upstream registries.
 
-## Recommended queue
+## Next steps
 
-- First: Prise architecture research only, for future multiplexer design; Tmmpr as the first standalone Rust revival candidate.
-- Next: Plutonem bounded rendering primitives and RxTUI comparison with Gristle.
-- Later: Emo-Audio and Barva for creative/audio projects; Eqdraw upstream evaluation, Comfy reference only.
+- Prise, Plutonem, Tmmpr and RxTUI: each piece of work needs its own scope and approval, and must pass the gates above.
+- Eqdraw, Emo-Audio, Comfy and Barva: keep as they are. Reassess only when a concrete independent use case exists.
+- New projects: none while acquisitions are paused.
 
-This queue does not change any product roadmap or start implementation. Reassess when a concrete independent use case exists.
+This register does not change any product roadmap or start implementation.
