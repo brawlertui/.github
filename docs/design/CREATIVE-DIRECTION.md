@@ -41,11 +41,11 @@ These are influences, not forks, dependencies or feature promises. Credit upstre
 
 Jupiter Mission's existing identity, product names and public tagline stay intact: **Open-source tools for making things. Useful on their own, better together.** The shared visual language belongs in structure, typography, precise geometry, purposeful data and consistent interaction rather than a mandatory palette or common chrome. Each product remains independently useful and recognisable. Preserve the identity masters; do not substitute typed wordmarks or redesign logos as part of an interface change.
 
-Adopters own their desktop layout, distribution policy, system controls and branding. Starfield is a desktop project under the Jupiter Mission umbrella with its own identity, and Tenrin is a separate project. No library requires either. Barless and spatial environments can use the same reusable components as ordinary desktops. Product-specific choices about a drop-down console, workspace layout, session changes and deployment belong to the respective product documentation. This profile does not authorise compositor or service replacement.
+Adopters own their desktop layout, distribution policy, system controls and branding. Starfield is a desktop project under the Jupiter Mission umbrella with its own identity. No library requires Starfield. Barless and spatial environments can use the same reusable components as ordinary desktops. Product-specific choices about a drop-down console, workspace layout, session changes and deployment belong to the respective product documentation. This profile does not authorise compositor or service replacement.
 
 ### Themes are subordinate to the design
 
-Jupiter Mission's own example themes may change, grow or be retired as the design develops. This covers only the examples in Jupiter Mission's own repositories. An adopter's themes belong to that adopter, and Tenrin Linux keeps all of its existing themes.
+Jupiter Mission's own example themes may change, grow or be retired as the design develops. This covers only the examples in Jupiter Mission's own repositories. An adopter's themes belong to that adopter.
 
 For the examples, a few excellent palettes are better than many inconsistent ones. The design should work in one colour, with no glow or wallpaper.
 
@@ -53,7 +53,7 @@ Nothing here gives permission to remove installed themes, change user settings o
 
 ## Product boundaries
 
-Jupiter Mission is an independent Rust ecosystem. This profile is for original instrumentation-style interfaces: coherent first-party examples, not mandatory styling for downstream users. Starfield, Tenrin Linux and Phospher make their own design choices. Reusable first-party capabilities belong here; adopter-specific application behaviour, architectural choices and product identity stay with each adopter. Respect current configurations and system services until a separately reviewed replacement is ready. Theme removal or migration requires an explicit decision and safe recovery.
+Jupiter Mission is an independent Rust ecosystem. This profile is for original instrumentation-style interfaces: coherent first-party examples, not mandatory styling for downstream users. Starfield and Phospher make their own design choices. Reusable first-party capabilities belong here; adopter-specific application behaviour, architectural choices and product identity stay with each adopter. Respect current configurations and system services until a separately reviewed replacement is ready. Theme removal or migration requires an explicit decision and safe recovery.
 
 ## Project responsibilities
 

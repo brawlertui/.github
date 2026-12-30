@@ -1,6 +1,6 @@
 # Jupiter Mission identity
 
-The emblem and wordmark for Jupiter Mission, sharing the same brand colours as Tenrin Linux:
+The emblem and wordmark for Jupiter Mission:
 
 | Colour | Value | For |
 | --- | --- | --- |

@@ -2,7 +2,7 @@
 
 Baseline review: 30 December 2026. This register covers preservation forks, not released or supported Jupiter Mission products.
 
-Jupiter Mission is an independent, general-purpose ecosystem. Anyone may use its components independently. Adoption is motivated by useful software, not by a requirement to use Tenrin or Starfield. No fork is a mandatory dependency of another project.
+Jupiter Mission is an independent, general-purpose ecosystem. Anyone may use its components independently. Adoption is motivated by useful software, not by a requirement to use Starfield. No fork is a mandatory dependency of another project.
 
 ## Adoption principles
 
