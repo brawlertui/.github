@@ -78,4 +78,4 @@ The overview is for orientation, not for everyday typing. Adopters own workspace
 
 ### Publishing inspector — generic component example
 
-A Gristle inspector or Rumble HUD may show validation outcomes, changed pages, privacy status and review identity, when a consuming publishing tool provides those facts. Do not bypass owner approval. A public website is for visitors reading content; its publishing tools and product identity remain separate.
+A terminal inspector or Rumble HUD may show validation outcomes, changed pages, privacy status and review identity, when a consuming publishing tool provides those facts. Do not bypass owner approval. A public website is for visitors reading content; its publishing tools and product identity remain separate.

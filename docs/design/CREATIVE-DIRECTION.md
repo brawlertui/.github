@@ -13,7 +13,7 @@ Take inspiration from design principles, not from exact movie screens, trademark
 | Alien | Industrial utility, dense yet ordered instrumentation, monochrome phosphor | System diagnostics, compact status panels, terminal-first controls |
 | Blade Runner | Analytical displays, careful framing, cinematic atmosphere | Image inspection, data exploration and media tools |
 | Star Wars | Vector geometry, trajectories, cockpit-style instrumentation | Orbital charts, spatial navigation, constellation maps |
-| [Ratatui](https://ratatui.rs/) | Practical terminal layout, modular widgets, keyboard interaction | Reusable Gristle controls, dashboards, inspectors and CLI companions |
+| [Ratatui](https://ratatui.rs/) | Practical terminal layout, modular widgets, keyboard interaction | Reusable Brawl controls, dashboards, inspectors and CLI companions. A reference only, never a dependency |
 | [Cool Retro Term](https://github.com/Swordfish90/cool-retro-term) | Configurable display character, separate from terminal behaviour | Optional phosphor-inspired presentation after terminal foundations are proven |
 | [eDEX-UI](https://github.com/GitSquared/edex-ui) | Real telemetry and contextual tools around a terminal | On-demand diagnostics, project-aware inspectors and connected instruments |
 | [DEX UI](https://github.com/seenaburns/dex-ui) | A visually coherent workspace around a functioning terminal | Original spatial overview and integrated instrument presentation |
@@ -43,7 +43,7 @@ These are influences, not forks, dependencies or feature promises. Credit upstre
 
 Jupiter Mission's existing identity, product names and public tagline stay intact: **Open-source tools for making things. Useful on their own, better together.** The shared visual language belongs in structure, typography, precise geometry, purposeful data and consistent interaction rather than a mandatory palette or common chrome. Each product remains independently useful and recognisable. Preserve the identity masters; do not substitute typed wordmarks or redesign logos as part of an interface change.
 
-Adopters own their desktop layout, distribution policy, system controls and branding. Tenrin and Starfield are independent adopter projects, not Jupiter Mission products. Barless and spatial environments can use the same reusable components as ordinary desktops. Product-specific choices about a drop-down console, workspace layout, session changes and deployment belong to the respective product documentation. This profile does not authorise compositor or service replacement.
+Adopters own their desktop layout, distribution policy, system controls and branding. Starfield is a desktop project under the Jupiter Mission umbrella with its own identity, and Tenrin is a separate project. No library requires either. Barless and spatial environments can use the same reusable components as ordinary desktops. Product-specific choices about a drop-down console, workspace layout, session changes and deployment belong to the respective product documentation. This profile does not authorise compositor or service replacement.
 
 ### Themes are subordinate to the design
 
@@ -55,12 +55,14 @@ Nothing here gives permission to remove installed themes, change user settings o
 
 ## Product boundaries
 
-Jupiter Mission is an independent Rust ecosystem. This profile is for original instrumentation-style interfaces: coherent first-party examples, not mandatory styling for downstream users. Tenrin Linux, Starfield and Phospher are independent adopters. Reusable first-party capabilities belong here; adopter-specific application behaviour, architectural choices and product identity stay with each adopter. Respect current configurations and system services until a separately reviewed replacement is ready. Theme removal or migration requires an explicit decision and safe recovery.
+Jupiter Mission is an independent Rust ecosystem. This profile is for original instrumentation-style interfaces: coherent first-party examples, not mandatory styling for downstream users. Starfield, Tenrin Linux and Phospher make their own design choices. Reusable first-party capabilities belong here; adopter-specific application behaviour, architectural choices and product identity stay with each adopter. Respect current configurations and system services until a separately reviewed replacement is ready. Theme removal or migration requires an explicit decision and safe recovery.
 
 ## Project responsibilities
 
-- Gristle: terminal widgets, layout, input, themes and custom drawing on Ratatui.
-- Rumble: native pixel layout, windows, panels and HUDs. Shared Gristle pages remain optional; native layouts are not required to use a terminal grid.
+- Bruiser: the terminal drawing core: cells, buffers, geometry, style, backend and input.
+- Brawl (planned): terminal widgets, controls and themes, built on Bruiser.
+- Gristle: frozen. It is kept working for the projects that use it.
+- Rumble: native pixel layout, windows, panels and HUDs. The existing Gristle page window stays until a reviewed migration; native layouts are not required to use a terminal grid.
 - Ruckus: terminal emulation, typography, keyboard, shell and editor compatibility.
 - Domino: project and Git status presentation, with truthful and read-only initial inspection.
 - Strider: session discovery and workspace management, according to verified provider capabilities.
