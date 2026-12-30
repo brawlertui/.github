@@ -1,6 +1,6 @@
 # UX standards
 
-**Status:** Proposed first-party design profile, pending review. This is not a product release commitment or a claim that the described components exist. Jupiter Mission's tools remain independent, customisable and useful with other visual styles.
+**Status:** Approved guidelines, 30 December 2026. They guide the projects in this ecosystem and are not mandatory for third-party developers. Approval is not a release commitment or a claim that the described components exist. Anything still called a candidate or proposed remains open. Jupiter Mission's tools stay independent, customisable and useful with other visual styles.
 
 See the [design documentation index](README.md).
 
@@ -29,20 +29,20 @@ For barless adopters, do not recreate every former bar widget. Use an existing C
 | Activate | Enter; Space for toggles where appropriate |
 | Dismiss | Escape; same opener shortcut for transient overlays where supported |
 | Search | / in a non-editing TUI or a clearly documented search command |
-| Help | ? or a visible key hint; use only where it cannot interfere with text entry |
+| Help | ? opens a separate help view; use only where it cannot interfere with text entry |
 | Quit | Explicit documented action; Ctrl+C for an interruptible CLI, not an implicit destructive operation |
 | Commands | Searchable action list with the actual effective shortcut |
 
 These are candidate defaults, not permission to change existing shortcuts. Confirm the owning application's conventions, compositor bindings, terminal protocols and editor conflicts. For modes, indicate mode visibly and provide a predictable return path. Don't bind navigation letters while a text field has focus. Never steal normal application typing for workspace navigation.
 
-A short key-hint strip is useful for unfamiliar operations. Hide redundant hints when the task is obvious. Always provide discoverability for essential controls.
+Pop-up HUDs do not show key hints. List their keys in a separate help view that is easy to find, such as from the command list or a documented help shortcut. Full applications may keep a short key-hint strip for unfamiliar operations, and should hide it when the task is obvious. Essential controls must always be discoverable.
 
 ### 4.3 HUD contract
 
 A HUD is a transient, contextual surface, not another permanent bar.
 
 - **Open:** assign a configurable shortcut and optional command-palette entry; don't interrupt normal typing unexpectedly.
-- **Placement:** respect monitor, scale, available area and compositor. A compact top-right status panel is a reasonable default for the system HUD; choose other positions based on where the task is taking place.
+- **Placement:** top right by default, and always configurable. Respect monitor, scale, available area and compositor. Where the desktop decides the position, say so rather than promise one.
 - **Focus:** focus interactive HUDs only when needed; passive telemetry must not capture input. On dismissal, request focus return where supported and verify what the compositor actually does.
 - **Dismiss:** Escape, the opener shortcut and outside click where supported; outside clicks must not accidentally trigger destructive controls.
 - **Fallback:** ordinary native window or useful CLI/TUI output if layer-shell is unavailable; don't claim equivalent keyboard/positioning without testing.
@@ -85,5 +85,5 @@ Errors and logs should be terminal-safe; never expose credentials, sensitive fil
 - Focused work should remain uncluttered. An overview, inspector or sustained monitoring workspace is an explicit choice, not a permanent layer behind every application.
 - A terminal-aware directory, project or session inspector observes documented and authorised state. Show unknown when the provider cannot resolve it; never infer unsaved editor state from Git.
 - A workspace overview should show configured relationships and actual status, not decorative connections. Moving between views must not imply a restart, process persistence or guaranteed embedding.
-- Routine notifications respect Do Not Disturb. System-critical warnings must have a tested timely delivery route even with a bar absent, Do Not Disturb enabled and HUD closed. Do not silently suppress critical events or make essential confirmations depend on a fleeting popup; keep an accessible history or durable action route, with safe handling of expiry and cancellation. Criticality is a documented policy, not a way for arbitrary apps to bypass user preferences.
+- Routine notifications respect Do Not Disturb. System-critical warnings must have a tested timely delivery route even with a bar absent, Do Not Disturb enabled and HUD closed. Do not silently suppress critical events or make essential confirmations depend on a fleeting popup; keep an accessible history or durable action route, with safe handling of expiry and cancellation. Critical events must stay visible when they happen and recoverable afterwards. Each adopter decides how its quiet mode treats routine messages, including whether hidden ones are kept; these guidelines do not change Tenrin's current quiet mode. Criticality is a documented policy, not a way for arbitrary apps to bypass user preferences.
 - Secure lock and authentication remain separate trusted mechanisms. Never replace them with ordinary terminal or graphical overlays.

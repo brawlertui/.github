@@ -1,6 +1,6 @@
 # Design system
 
-**Status:** Proposed first-party design profile, pending review. This is not a product release commitment or a claim that the described components exist. Jupiter Mission's tools remain independent, customisable and useful with other visual styles.
+**Status:** Approved guidelines, 30 December 2026. They guide the projects in this ecosystem and are not mandatory for third-party developers. Approval is not a release commitment or a claim that the described components exist. Anything still called a candidate or proposed remains open. Jupiter Mission's tools stay independent, customisable and useful with other visual styles.
 
 See the [design documentation index](README.md).
 
@@ -31,7 +31,7 @@ Density modes are optional. A compact inspector may display more data than a nar
 
 ### 3.3 Semantic colour tokens
 
-Colour is a skin on a stable interface. Components consume semantic roles, not hardcoded accent hues. A theme must define and test all roles. The following **candidate reference palette** is an original starting point for first-party fixtures, not a newly approved default or a replacement for Nightfall.
+Colour is a skin on a stable interface. Components consume semantic roles, not hardcoded accent hues. A theme must define and test all roles. The following **candidate reference palette** is an original starting point for first-party fixtures, not an approved default or a replacement for any product's existing theme.
 
 | Token | Candidate hex | Purpose |
 |---|---|---|
@@ -49,9 +49,11 @@ Colour is a skin on a stable interface. Components consume semantic roles, not h
 | selection_bg | #25423C | Selected row |
 | selection_fg | #E2F5ED | Selected row text |
 
-Candidate companion families: monochrome phosphor green, industrial amber, cool cyan and a neutral light/high-contrast profile. Keep their typography, borders, hierarchy and interaction identical. Existing colour palettes may be adapted, selectively retained or retired after testing and owner approval. A single strong design profile is sufficient for early development.
+Candidate companion families: monochrome phosphor green, industrial amber, cool cyan and a neutral light/high-contrast profile. Keep their typography, borders, hierarchy and interaction identical. Jupiter Mission's own example palettes may be adapted or retired after testing and owner approval. Adopters' palettes are their own. A single strong design profile is sufficient for early development.
 
 A theme is approved on evidence: text/background combinations, selected states, focus, icons and meaningful chart marks are evaluated in actual rendering. Use 4.5:1 for ordinary text, 3:1 for large text and meaningful non-text boundaries as design targets; use a higher contrast option where possible. For terminal palettes, verify the actual emulator mapping and fallback. Do not claim accessibility compliance solely from hex values or screenshots. Do not use colour alone for status.
+
+A selected row uses a tint and a subtle indicator, such as a small marker or a change in text weight. The indicator must still be clear in a one-colour theme, must not move the text, and must look different from keyboard focus.
 
 Suggested interchange shape (illustrative, not an implemented API):
 

@@ -1,6 +1,6 @@
 # Design review checklist
 
-**Status:** Proposed first-party design profile, pending review. This is not a product release commitment or a claim that the described components exist. Jupiter Mission's tools remain independent, customisable and useful with other visual styles.
+**Status:** Approved guidelines, 30 December 2026. They guide the projects in this ecosystem and are not mandatory for third-party developers. Approval is not a release commitment or a claim that the described components exist. Anything still called a candidate or proposed remains open. Jupiter Mission's tools stay independent, customisable and useful with other visual styles.
 
 See the [design documentation index](README.md).
 
@@ -11,12 +11,12 @@ Every new first-party screen or reusable control should have a concise spec and 
 | Check | Evidence to collect |
 |---|---|
 | Correct task | End-to-end user scenario and actual outcome |
-| Keyboard | All essential actions, focus order/return, escape, input mode, conflict checks |
+| Keyboard | All essential actions, pop-up HUD keys listed in a separate help view, focus order/return, escape, input mode, conflict checks |
 | Mouse / touchpad | Hit areas, hover, scroll, click outside, drag only where relevant |
 | TUI resize | Representative 60x20, 80x24, 120x40 cells and the declared minimum; graceful overflow |
 | Native scale | 100%, 125%, 150%, 200% logical scaling; additional fractional settings where supported |
 | Display | Small laptop, wide display, virtual second output, physical multi-monitor when available; unplug/wake |
-| Accessibility | Contrast pairs, all state labels without colour, reduced motion, keyboard-only, actual screen reader where supported |
+| Accessibility | Contrast pairs, all state labels without colour, selected rows clear in a one-colour theme, reduced motion, keyboard-only, actual screen reader where supported |
 | Localisation | Long names, CJK, combining accents, emoji, Unicode width, long paths, safe diagnostic escaping |
 | Data states | Zero, boundary, stale, unavailable, empty, disconnected, slow provider, error and recovery |
 | Performance | Record environment, cold/warm open latency, idle CPU, RSS, update cadence and close behaviour; compare to baseline |

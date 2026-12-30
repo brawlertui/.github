@@ -1,6 +1,6 @@
 # Creative direction
 
-**Status:** Proposed first-party design profile, pending review. This is not a product release commitment or a claim that the described components exist. Jupiter Mission's tools remain independent, customisable and useful with other visual styles.
+**Status:** Approved guidelines, 30 December 2026. They guide the projects in this ecosystem and are not mandatory for third-party developers. Approval is not a release commitment or a claim that the described components exist. Anything still called a candidate or proposed remains open. Jupiter Mission's tools stay independent, customisable and useful with other visual styles.
 
 See the [design documentation index](README.md).
 
@@ -47,9 +47,11 @@ Adopters own their desktop layout, distribution policy, system controls and bran
 
 ### Themes are subordinate to the design
 
-Design direction: existing themes may stay or go; **the design is what matters**. Do not treat preservation of the number of themes as a permanent product requirement. A small number of excellent palettes is preferable to many inconsistent ones. The design should work in one colour, with no glow or wallpaper.
+Jupiter Mission's own example themes may change, grow or be retired as the design develops. This covers only the examples in Jupiter Mission's own repositories. An adopter's themes belong to that adopter, and Tenrin Linux keeps all of its existing themes.
 
-This is direction to evaluate the theme strategy, not permission to remove installed themes, change user settings or rewrite the current engine today. First audit the existing theme system, prove the new interface language against a representative palette, then decide which palettes or compatibility paths earn their place. Retire themes only through an explicit owner-approved migration with recovery. Until that happens, keep existing working configurations safe.
+For the examples, a few excellent palettes are better than many inconsistent ones. The design should work in one colour, with no glow or wallpaper.
+
+Nothing here gives permission to remove installed themes, change user settings or rewrite a working theme engine. Retire an example theme only through an explicit, owner-approved change with a way back, and keep existing configurations working.
 
 ## Product boundaries
 
