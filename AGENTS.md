@@ -9,7 +9,7 @@ This repository is the Jupiter Mission organisation front page. It is not a prod
 - The public page is [`profile/README.md`](profile/README.md).
 - Keep the tagline: **Open-source tools for making things. Useful on their own, better together.**
 - Keep the existing visual identity in [`assets/identity/`](assets/identity/).
-- Describe Jupiter Mission as an independent Rust ecosystem of libraries, tools and extensions.
+- Describe Jupiter Mission as an independent, library-first Rust ecosystem, with tools and desktop software alongside the libraries.
 - Keep the Build and Work groups, and honest product statuses.
 - Link only publicly accessible repositories. Do not add broken links to private ones.
 - Keep Blutto marked as planned until a repository exists.

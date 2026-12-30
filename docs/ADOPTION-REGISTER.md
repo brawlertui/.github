@@ -28,7 +28,9 @@ Approved on 30 December 2026. A priority sets the direction for a project. It do
 | RxTUI | Selective evaluation alongside Gristle | Compare individual ideas and components with Gristle. The two frameworks will not be merged. |
 | Eqdraw, Emo-Audio, Comfy, Barva | Preservation fork | Keep the code, history and licences available. No development is planned. |
 
-**Further acquisitions are paused. The later library-first reset freezes Gristle; earlier Gristle-specific comparison priorities are retained below as historical decisions, not active work. Any evaluation or port now needs a concrete independent use case, separate approval and the existing adoption gates; Bruiser and Brawl must remain free of Ratatui dependencies.** No more projects will be forked or adopted until the pause is lifted.
+**Further acquisitions are paused.** No more projects will be forked or adopted until the pause is lifted.
+
+**Gristle is now frozen,** so the RxTUI comparison above and in the triage table is a past decision, not active work. Any evaluation or port needs its own use case, separate approval and the [adoption gates](#adoption-gates). Bruiser and Brawl must stay free of Ratatui, so code that depends on Ratatui cannot move into them.
 
 ## Verified inventory
 
