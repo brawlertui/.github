@@ -14,6 +14,7 @@ This repository is the Jupiter Mission organisation front page. It is not a prod
 - Link only publicly accessible repositories. Do not add broken links to private ones.
 - Keep Blutto marked as planned until a repository exists.
 - Tenrin Linux is an adopter, not a Jupiter Mission product or a requirement.
+- Actively developed libraries and applications should be Rust-native. The [adoption register](docs/ADOPTION-REGISTER.md) sets the rules for preservation forks, and further acquisitions are paused.
 - This repository is public.
 
 ## Rules
