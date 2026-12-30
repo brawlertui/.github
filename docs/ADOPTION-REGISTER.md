@@ -72,7 +72,7 @@ The dispositions below follow the approved priorities. No development has starte
 - Plutonem: retrieved four C files and header at baseline; compiled each with GCC 14.2.0 `-Wall -Wextra -Werror -O3 -c`; archived objects with `ar rcs libpluto.a`. Passed. No examples or terminal runtime executed.
 - Barva: Python 3.12.16 AST parsing of all 20 tracked Python files in isolated scratch directory passed. No imports, dependencies, package installation or runtime tests.
 - Rust/Cargo, Zig, Gitleaks unavailable in review environment. Full repository checkout was unavailable (Git HTTPS certificate verification failed). No TLS bypass. No Rust or Zig builds/tests, full dependency advisory scan, secret scan, runtime compatibility or full file-by-file audit performed. Unknown is not pass.
-- Inherited workflows exist in Prise, Tmmpr, Comfy and Emo-Audio. Check Actions settings before future pushes in those forks; do not enable or trigger workflows without approval. No fork source, workflow, repository settings, package or release changed during this review.
+- Inherited workflows exist in Prise, Tmmpr, Comfy and Emo-Audio. Since 30 December 2026, GitHub Actions is switched off in all eight forks, with their workflow files unchanged. Check that setting before future pushes; do not enable or trigger workflows without approval. No fork source, workflow, repository settings, package or release changed during this review.
 
 ## Outstanding verification
 
