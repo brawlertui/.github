@@ -4,7 +4,7 @@
 
 See the [design documentation index](README.md).
 
-This is a shared, optional design language for Jupiter Mission tools and adopters, not merely a theme for individual applications. The design direction draws on the industrial computer screens of *Alien*, the analytical displays of *Blade Runner*, the vector instrumentation of *Star Wars*, and the practical terminal interfaces enabled by Ratatui. The desired result is original Rust software that feels like an instrument: responsive, precise, atmospheric, purposeful and keyboard-first.
+This is a shared, optional design language for Jupiter Mission tools and adopters, not merely a theme for individual applications. The design direction draws on the industrial computer screens of *Alien*, the analytical displays of *Blade Runner*, the vector instrumentation of *Star Wars*, and practical terminal interfaces. The desired result is original Rust software that feels like an instrument: responsive, precise, atmospheric, purposeful and keyboard-first.
 
 Take inspiration from design principles, not from exact movie screens, trademarks, fictional interfaces, characters, layouts, artwork, logos or sounds. Do not recreate a particular film prop or another product's interface. Develop a recognisable original vocabulary.
 
@@ -13,14 +13,12 @@ Take inspiration from design principles, not from exact movie screens, trademark
 | Alien | Industrial utility, dense yet ordered instrumentation, monochrome phosphor | System diagnostics, compact status panels, terminal-first controls |
 | Blade Runner | Analytical displays, careful framing, cinematic atmosphere | Image inspection, data exploration and media tools |
 | Star Wars | Vector geometry, trajectories, cockpit-style instrumentation | Orbital charts, spatial navigation, constellation maps |
-| [Ratatui](https://ratatui.rs/) | Practical terminal layout, modular widgets, keyboard interaction | Reusable Brawl controls, dashboards, inspectors and CLI companions. A reference only, never a dependency |
 | [Cool Retro Term](https://github.com/Swordfish90/cool-retro-term) | Configurable display character, separate from terminal behaviour | Optional phosphor-inspired presentation after terminal foundations are proven |
 | [eDEX-UI](https://github.com/GitSquared/edex-ui) | Real telemetry and contextual tools around a terminal | On-demand diagnostics, project-aware inspectors and connected instruments |
 | [DEX UI](https://github.com/seenaburns/dex-ui) | A visually coherent workspace around a functioning terminal | Original spatial overview and integrated instrument presentation |
 
 ### Research notes — 29 December 2026
 
-- [Ratatui's widget examples](https://ratatui.rs/examples/widgets/) show charts, canvases, calendars, gauges and custom drawing. [Ratatui-image](https://github.com/ratatui/ratatui-image) shows how supported terminal graphics protocols and character-based fallbacks can coexist. Pictures in a terminal do not by themselves provide interactive native GUI embedding.
 - Cool Retro Term's [renderer](https://github.com/Swordfish90/cool-retro-term/blob/master/app/qml/ShaderTerminal.qml) separates CRT-style effects from the terminal content. Learn from the separation, not its exact shaders, fonts, colour profiles or interface. Crisp text, predictable performance and ordinary application compatibility come first.
 - eDEX-UI combines a terminal with system monitoring, a directory view that follows the shell, network visualisation and configurable presentation. Its [theme documentation](https://github.com/GitSquared/edex-ui/wiki/Themes) illustrates the value of separating typography, display and semantic state. The original project was archived in 2021; treat it as research, not a dependency or a supported desktop foundation.
 - DEX UI demonstrates visual integration around a real terminal but was an art experiment with much of its displayed data not connected to system providers. Take the idea of a coherent workspace, not simulated telemetry or its layout.
@@ -37,7 +35,7 @@ These are influences, not forks, dependencies or feature promises. Credit upstre
 5. **Instrument, not decoration.** Every meter, graph, line, alert and label must convey something meaningful. Decorative artwork belongs in deliberate artwork surfaces, not in the way of work.
 6. **Truthful state.** A connection, meter, progress indicator, process, agent or repository status reflects measured or explicitly declared state. Unknown is not zero; disconnected is not failed; pending is not complete.
 7. **Independent products, coherent family.** Jupiter Mission libraries remain independently useful and customisable. Adopters may apply a coherent visual and interaction language without mandating the same look in third-party apps.
-8. **Rust-first and practical.** Keep proven foundations (Linux, Wayland, Ratatui, established upstream crates) where appropriate. Reusable first-party capabilities belong in Jupiter Mission. Adopt them only after working evidence, not a promise of future compatibility.
+8. **Rust-first and practical.** Keep proven foundations (Linux, Wayland, established upstream crates) where appropriate. Reusable first-party capabilities belong in Jupiter Mission. Adopt them only after working evidence, not a promise of future compatibility.
 
 ### Brand and product expression
 
@@ -61,7 +59,7 @@ Jupiter Mission is an independent Rust ecosystem. This profile is for original i
 
 - Bruiser: the terminal drawing core: cells, buffers, geometry, style, backend and input.
 - Brawl (planned): terminal widgets, controls and themes, built on Bruiser.
-- Gristle: frozen. It is kept working for the projects that use it.
+- Gristle: retired. It is kept working for the projects that still use it.
 - Rumble: native pixel layout, windows, panels and HUDs. The existing Gristle page window stays until a reviewed migration; native layouts are not required to use a terminal grid.
 - Ruckus: terminal emulation, typography, keyboard, shell and editor compatibility.
 - Domino: project and Git status presentation, with truthful and read-only initial inspection.

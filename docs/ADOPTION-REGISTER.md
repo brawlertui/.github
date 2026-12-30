@@ -30,7 +30,7 @@ Approved on 30 December 2026. A priority sets the direction for a project. It do
 
 **Further acquisitions are paused.** No more projects will be forked or adopted until the pause is lifted.
 
-**Gristle is now frozen,** so the RxTUI comparison above and in the triage table is a past decision, not active work. Any evaluation or port needs its own use case, separate approval and the [adoption gates](#adoption-gates). Bruiser and Brawl must stay free of Ratatui, so code that depends on Ratatui cannot move into them.
+**Gristle is now retired,** so the RxTUI comparison above and in the triage table is a past decision, not active work. Any evaluation or port needs its own use case, separate approval and the [adoption gates](#adoption-gates). Bruiser and Brawl must stay independent, so code that depends on another terminal UI framework cannot move into them.
 
 ## Verified inventory
 

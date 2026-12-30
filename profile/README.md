@@ -9,7 +9,9 @@
 
 Open-source tools for making things. Useful on their own, better together.
 
-Jupiter Mission is an independent, library-first Rust ecosystem, with tools and desktop software alongside the libraries. Each product has its own job. Use one, or combine them. A command-line tool, a terminal app and a desktop app can share behaviour without sharing a look. Bruiser, Brawl, Rumble and Blutto together form Brawler. Those libraries keep their own names.
+Jupiter Mission is the umbrella organisation for independent Rust libraries and software. Each product has its own job. Use one, or combine them.
+
+Brawler is a modular Rust toolkit for building terminal user interfaces, interactive applications and graphics. Developed by Jupiter Mission. It comprises Bruiser, Brawl, Rumble and Blutto. Those libraries keep their own names.
 
 ### Build
 
@@ -29,9 +31,9 @@ Jupiter Mission is an independent, library-first Rust ecosystem, with tools and 
 | **Domino** | A dashboard for projects and Git status | Paused |
 | **Strider** | Session and workspace management | Paused |
 
-Each product is meant to be useful on its own. Combining them is optional. Ratatui is an architectural reference for Bruiser and Brawl, not a dependency; the libraries own their API and implementation. Starfield consumes independently useful tools and retains its own identity.
+Each product is meant to be useful on its own. Combining them is optional. Starfield and Ruckus are independent projects under Jupiter Mission, separate from Brawler. Starfield keeps its own identity.
 
-[Gristle](https://github.com/jupitermission/gristle) is frozen legacy work. Rumble still uses it until a reviewed migration replaces that dependency. Ruckus and Rumble evolve in response to real needs. Tenrin Linux is a legacy adopter, not a requirement.
+[Gristle](https://github.com/jupitermission/gristle) is retired. Rumble still uses it until a reviewed migration replaces that dependency. Tenrin Linux is frozen and is not a requirement. Arch Linux is the development platform.
 
 The organisation also keeps [preservation forks](https://github.com/jupitermission/.github/blob/main/docs/ADOPTION-REGISTER.md) of eight open-source projects by other people. They keep their original authors, history and licences, and are not Jupiter Mission products.
 
