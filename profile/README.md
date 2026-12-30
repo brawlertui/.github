@@ -20,7 +20,7 @@ Brawler is a modular Rust toolkit for building terminal user interfaces, interac
 | **Blutto** | A framework for command-line tools | Planned |
 | [**Bruiser**](https://github.com/jupitermission/bruiser) | Independent immediate-mode terminal UI core | Phase 1, unreleased |
 | **Brawl** | Widgets, components and themes built on Bruiser | Planned |
-| [**Rumble**](https://github.com/jupitermission/rumble) | A native graphical interface toolkit for Wayland, with a standalone HUD runner | Early code |
+| [**Rumble**](https://github.com/jupitermission/rumble) | A pixel graphics toolkit for Wayland, with a standalone HUD runner | Early code |
 
 ### Work
 
@@ -33,7 +33,7 @@ Brawler is a modular Rust toolkit for building terminal user interfaces, interac
 
 Each product is meant to be useful on its own. Combining them is optional. Starfield and Ruckus are independent projects under Jupiter Mission, separate from Brawler. Starfield keeps its own identity.
 
-[Gristle](https://github.com/jupitermission/gristle) is retired. Rumble still uses it until a reviewed migration replaces that dependency. Tenrin Linux is frozen and is not a requirement. Arch Linux is the development platform.
+[Gristle](https://github.com/jupitermission/gristle) is retired. Rumble still uses it until a reviewed migration replaces that dependency. Arch Linux is the development platform.
 
 The organisation also keeps [preservation forks](https://github.com/jupitermission/.github/blob/main/docs/ADOPTION-REGISTER.md) of eight open-source projects by other people. They keep their original authors, history and licences, and are not Jupiter Mission products.
 
