@@ -14,7 +14,8 @@ This repository is the Jupiter Mission organisation front page. It is not a prod
 - Link only publicly accessible repositories. Do not add broken links to private ones.
 - Keep Blutto marked as planned until a repository exists.
 - Jupiter Mission is library-first. Bruiser owns the independent immediate-mode TUI core; Brawl is planned higher-level widgets and themes. Ratatui is a reference, never a direct or transitive dependency of these libraries. No API compatibility requirement.
-- Starfield is the desktop project under the strategic umbrella; retain independent identity and repository, with no required library dependency on it. Ruckus and Rumble evolve in response to real requirements.
+- Brawler is the collective identity of Bruiser, Brawl, Rumble and Blutto. Those libraries keep their own names. Do not introduce a separate Brawler crate.
+- Starfield is the desktop project in this organisation; retain independent identity and repository, with no required library dependency on it. Starfield remains architecturally independent of Brawler. Ruckus and Rumble evolve in response to real requirements.
 - Gristle is frozen legacy code, Domino and Strider are paused, and Tenrin is a frozen external legacy adopter, not a requirement.
 - Actively developed libraries and applications should be Rust-native. The [adoption register](docs/ADOPTION-REGISTER.md) sets the rules for preservation forks, and further acquisitions are paused.
 - This repository is public.

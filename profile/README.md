@@ -9,7 +9,7 @@
 
 Open-source tools for making things. Useful on their own, better together.
 
-Jupiter Mission is an independent, library-first Rust ecosystem, with tools and desktop software alongside the libraries. Each product has its own job. Use one, or combine them. A command-line tool, a terminal app and a desktop app can share behaviour without sharing a look.
+Jupiter Mission is an independent, library-first Rust ecosystem, with tools and desktop software alongside the libraries. Each product has its own job. Use one, or combine them. A command-line tool, a terminal app and a desktop app can share behaviour without sharing a look. Bruiser, Brawl, Rumble and Blutto together form Brawler. Those libraries keep their own names.
 
 ### Build
 
@@ -25,7 +25,7 @@ Jupiter Mission is an independent, library-first Rust ecosystem, with tools and 
 | Project | What it is | Status |
 | --- | --- | --- |
 | **Ruckus** | A Wayland terminal emulator | Early code |
-| [**Starfield**](https://github.com/starfield-de) | A terminal-centred Wayland desktop environment | Early development, source not public yet |
+| **Starfield** | A terminal-centred Wayland desktop environment | Early development, source not public yet |
 | **Domino** | A dashboard for projects and Git status | Paused |
 | **Strider** | Session and workspace management | Paused |
 
