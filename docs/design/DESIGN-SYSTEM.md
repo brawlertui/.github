@@ -49,7 +49,7 @@ Colour is a skin on a stable interface. Components consume semantic roles, not h
 | selection_bg | #25423C | Selected row |
 | selection_fg | #E2F5ED | Selected row text |
 
-Candidate companion families: monochrome phosphor green, industrial amber, cool cyan and a neutral light/high-contrast profile. Keep their typography, borders, hierarchy and interaction identical. BrawlerTUI's own example palettes may be adapted or retired after testing and owner approval. Adopters' palettes are their own. A single strong design profile is sufficient for early development.
+Candidate companion families: rich multicolour, monochrome phosphor green, warm ember, bright neon, industrial amber, cool cyan and a neutral light/high-contrast profile. All are optional, and none is the default for other people's work. Keep their typography, borders, hierarchy and interaction identical. BrawlerTUI's own example palettes may be adapted or retired after testing and owner approval. Adopters' palettes are their own. A single strong design profile is sufficient for early development.
 
 A theme is approved on evidence: text/background combinations, selected states, focus, icons and meaningful chart marks are evaluated in actual rendering. Use 4.5:1 for ordinary text, 3:1 for large text and meaningful non-text boundaries as design targets; use a higher contrast option where possible. For terminal palettes, verify the actual emulator mapping and fallback. Do not claim accessibility compliance solely from hex values or screenshots. Do not use colour alone for status.
 

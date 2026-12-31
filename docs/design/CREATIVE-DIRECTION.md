@@ -31,7 +31,7 @@ Credit upstream projects when their work is used, and check the exact licence be
 
 ### Brand and product expression
 
-BrawlerTUI's product names and public tagline stay intact: **Your work. Your look.** The shared visual language belongs in structure, typography, precise geometry, purposeful data and consistent interaction rather than a mandatory palette or common chrome. Each product remains independently useful and recognisable. Preserve the identity masters; do not substitute typed wordmarks or redesign logos as part of an interface change.
+BrawlerTUI's product names and public tagline stay intact: **Your work. Your look.** The shared visual language belongs in structure, typography, precise geometry, purposeful data and consistent interaction rather than a mandatory palette or common chrome. Each product remains independently useful and recognisable. The Jupiter Mission artwork is preserved as historical material. Do not design or change a logo as part of an interface change.
 
 Adopters own their desktop layout, distribution policy, system controls and branding. MoonPie is an independent desktop project in the BrawlerTUI ecosystem with its own identity. No library requires MoonPie. Barless and spatial environments can use the same reusable components as ordinary desktops. Product-specific choices about a drop-down console, workspace layout, session changes and deployment belong to the respective product documentation. This profile does not authorise compositor or service replacement.
 
@@ -39,7 +39,9 @@ Adopters own their desktop layout, distribution policy, system controls and bran
 
 BrawlerTUI's own example themes may change, grow or be retired as the design develops. This covers only the examples in BrawlerTUI's own repositories. An adopter's themes belong to that adopter.
 
-For the examples, a few excellent palettes are better than many inconsistent ones. Working in one colour is a useful check, not a requirement. Colourful designs are equally welcome.
+**Rich, multicolour interfaces are welcome**, and so are quiet, single-colour ones. Phosphor, ember, neon and other palettes are options to choose from, side by side with full colour. None of them is the house style, and none is required.
+
+For the examples, a few excellent palettes are better than many inconsistent ones, and together they should show clearly different looks. Working in one colour is a useful check, not a requirement.
 
 Nothing here gives permission to remove installed themes, change user settings or rewrite a working theme engine. Retire an example theme only through an explicit, owner-approved change with a way back, and keep existing configurations working.
 
@@ -52,7 +54,7 @@ BrawlerTUI is an independent Rust ecosystem. This profile is for original instru
 - Bruiser: the terminal drawing core: cells, buffers, geometry, style, backend and input.
 - Brawl (Phase 1 complete): terminal widgets, controls and themes, built on Bruiser.
 - Gristle: retired. It is kept working for the projects that still use it.
-- Rumble: native pixel layout, windows, panels and HUDs. The existing Gristle page window stays until a reviewed migration; native layouts are not required to use a terminal grid.
+- Rumble: native pixel layout, windows, panels and HUDs on Wayland. Pixel graphics, animation and visualisation for terminal applications are its future direction, pending an architectural review. None of that is built. The existing Gristle page window stays until a reviewed migration; native layouts are not required to use a terminal grid.
 - Ruckus: terminal emulation, typography, keyboard, shell and editor compatibility.
 - Domino: project and Git status presentation, with truthful and read-only initial inspection.
 - Strider: session discovery and workspace management, according to verified provider capabilities.

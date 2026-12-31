@@ -8,8 +8,8 @@ This repository is the BrawlerTUI organisation front page. It is not a product r
 
 - The public page is [`profile/README.md`](profile/README.md).
 - Keep the tagline: **Your work. Your look.**
-- Keep the existing visual identity in [`assets/identity/`](assets/identity/).
-- Describe BrawlerTUI as a terminal-focused ecosystem, with a core toolkit of four libraries and independently usable companion applications. It was called BrawlerTUI until 31 December 2026.
+- The Jupiter Mission artwork in [`assets/identity/`](assets/identity/) is historical material. Keep it unchanged, and do not use it as a BrawlerTUI logo. The front page has a plain heading until Finn approves a new logo.
+- Describe BrawlerTUI as a terminal-focused ecosystem, with a core toolkit of four libraries and independently usable companion applications. It was called Jupiter Mission until 31 December 2026.
 - Keep the toolkit and companion groups, and honest product statuses. The focus is the toolkit, MoonPie and Ruckus.
 - Link only publicly accessible repositories. Do not add broken links to private ones.
 - Keep Blutto marked as planned until a repository exists.
