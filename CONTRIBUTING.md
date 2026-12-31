@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping with Jupiter Mission.
+Thank you for helping with BrawlerTUI.
 
 This repository holds the organisation front page. The products themselves live in their own repositories.
 
@@ -15,8 +15,8 @@ GitHub is the engineering source of truth.
 
 ## What we ask
 
-- Keep the public tagline and visual identity unless Finn approves a change.
-- Describe Jupiter Mission as an independent, library-first Rust ecosystem, with tools and desktop software alongside the libraries.
+- Keep the public tagline, and keep the front page's plain heading until Finn approves a logo.
+- Describe BrawlerTUI as an independent, library-first Rust ecosystem, with tools and desktop software alongside the libraries.
 - Link only repositories that outsiders can open.
 - Say what is true today. Do not present planned work as finished.
 - Do not publish private notes or retired ideas as current direction.

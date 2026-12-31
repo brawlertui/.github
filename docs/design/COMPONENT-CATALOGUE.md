@@ -1,6 +1,6 @@
 # Component catalogue
 
-**Status:** Approved guidelines, 30 December 2026. They guide the projects in this ecosystem and are not mandatory for third-party developers. Approval is not a release commitment or a claim that the described components exist. Anything still called a candidate or proposed remains open. Jupiter Mission's tools stay independent, customisable and useful with other visual styles.
+**Status:** Approved guidelines, 30 December 2026. They guide the projects in this ecosystem and are not mandatory for third-party developers. Approval is not a release commitment or a claim that the described components exist. Anything still called a candidate or proposed remains open. BrawlerTUI's tools stay independent, customisable and useful with other visual styles.
 
 See the [design documentation index](README.md).
 
@@ -15,7 +15,7 @@ The goal is a real component library, not a list of widgets promised for a singl
 | Spatial | node, connector, viewport, map, radial/orbital view, radar-style plot, wireframe, topology, treemap | Character-based drawing on Bruiser where useful; Rumble future native scene/canvas work; adopting workspaces own layout policy and graph meaning |
 | Media | image picker, pixel/ASCII artwork, waveform, spectrum, spectrogram, optional visualiser | Existing picker where applicable; new work bounded by actual data sources |
 | Feedback | tooltips, messages, confirmations, loading, errors, alerts | Shared semantics; surface-specific rendering |
-| System | system HUD, network/audio/power controls, launchers | The distribution or adopter owns policy and providers; Jupiter Mission renders reusable components |
+| System | system HUD, network/audio/power controls, launchers | The distribution or adopter owns policy and providers; BrawlerTUI renders reusable components |
 | Website | command links, article navigation, project chooser, accessible visual art | Separate web products own rendering and publishing workflow |
 
 ### Candidate application families
@@ -30,7 +30,7 @@ These are examples of tasks, not commitments to new binaries or repositories. Ev
 | Development | Project/Git inspector, build logs and session overview with read-only data initially |
 | Creative and analytical | Media browsing, pixel/vector drawing, system or audio waveforms, network topology and scientific plots; explicit real data or labelled fictional fixtures |
 
-Adopters own their system policy and providers; shared UI capabilities can live in Jupiter Mission when justified. Preserve current Linux backends and do not change package or service dependencies simply to match a visual reference.
+Adopters own their system policy and providers; shared UI capabilities can live in BrawlerTUI when justified. Preserve current Linux backends and do not change package or service dependencies simply to match a visual reference.
 
 ### Component spec template (copy into a product repo when implementing)
 

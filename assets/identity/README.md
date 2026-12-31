@@ -1,6 +1,8 @@
-# Jupiter Mission identity
+# Jupiter Mission identity (historical)
 
-The emblem and wordmark for Jupiter Mission:
+**Not the BrawlerTUI logo.** Jupiter Mission became BrawlerTUI on 31 December 2026. This artwork is preserved unchanged as historical material. Do not use it for BrawlerTUI's front page, avatar or documentation. BrawlerTUI uses a plain heading until its own logo is approved.
+
+The rest of this page describes the artwork as it was used. The emblem and wordmark for Jupiter Mission:
 
 | Colour | Value | For |
 | --- | --- | --- |
