@@ -7,6 +7,7 @@ Original, functional interfaces for Rust tools, in any visual style: readable te
 | Document | Purpose |
 |---|---|
 | [Creative direction](CREATIVE-DIRECTION.md) | Visual principles, product boundaries and the role of themes |
+| [Frater](MASCOT.md) | The mascot and logo: his look, and which version to use where |
 | [Design system](DESIGN-SYSTEM.md) | Geometry, typography, semantic colour tokens and motion |
 | [UX standards](UX-STANDARDS.md) | Keyboard interaction, surface selection, HUD lifecycle and accessibility |
 | [Component catalogue](COMPONENT-CATALOGUE.md) | Proposed reusable components and a component specification template |
