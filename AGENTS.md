@@ -2,22 +2,22 @@
 
 GitHub is the engineering source of truth for this repository.
 
-This repository is the Jupiter Mission organisation front page. It is not a product repository, and it has no `ROADMAP.md`.
+This repository is the BrawlerTUI organisation front page. It is not a product repository, and it has no `ROADMAP.md`.
 
 ## This repository
 
 - The public page is [`profile/README.md`](profile/README.md).
 - Keep the tagline: **Open-source tools for making things. Useful on their own, better together.**
 - Keep the existing visual identity in [`assets/identity/`](assets/identity/).
-- Describe Jupiter Mission as the umbrella organisation for independent Rust libraries and software.
-- Keep the Build and Work groups, and honest product statuses. The focus is Brawler, MoonPie and Ruckus.
+- Describe BrawlerTUI as a terminal-focused ecosystem, with a core toolkit of four libraries and independently usable companion applications. It was called BrawlerTUI until 31 December 2026.
+- Keep the toolkit and companion groups, and honest product statuses. The focus is the toolkit, MoonPie and Ruckus.
 - Link only publicly accessible repositories. Do not add broken links to private ones.
 - Keep Blutto marked as planned until a repository exists.
-- Jupiter Mission is library-first. Bruiser owns the independent immediate-mode TUI core; Brawl owns the higher-level widgets and themes built on it. These libraries own their APIs and must not take a direct or transitive dependency on another terminal UI framework. No API compatibility requirement.
-- Brawler is the modular Rust toolkit comprising Bruiser, Brawl, Rumble and Blutto. Those libraries keep their own names. Do not introduce a separate Brawler crate. Keep internal architectural references out of public-facing documentation.
-- MoonPie and Ruckus are independent projects in this organisation, separate from Brawler. MoonPie keeps its own identity and repository, with no required library dependency on it. Ruckus and Rumble evolve in response to real requirements.
+- BrawlerTUI is library-first. Bruiser owns the independent immediate-mode TUI core; Brawl owns the higher-level widgets and themes built on it. These libraries own their APIs and must not take a direct or transitive dependency on another terminal UI framework. No API compatibility requirement.
+- Bruiser, Brawl, Rumble and Blutto are the core toolkit, and keep their own names. Packages take the `brawlertui-` prefix; library and command names do not. A `brawlertui` crate waits until it would do something useful. Keep internal architectural references out of public-facing documentation.
+- MoonPie and Ruckus are independent projects in this organisation, separate from the toolkit. MoonPie keeps its own identity and repository, with no required library dependency on it. Ruckus and Rumble evolve in response to real requirements.
 - Gristle is retired, and Domino and Strider are paused. Keep current Gristle consumers working until a reviewed migration replaces them.
-- Jupiter Mission develops its own libraries and applications in Rust. It does not collect forks of other projects.
+- BrawlerTUI develops its own libraries and applications in Rust. It does not collect forks of other projects.
 - Do not add credits or lists of inspiration for projects that are not used. Always keep required licences, notices and genuine code provenance.
 - This repository is public.
 

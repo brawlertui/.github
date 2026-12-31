@@ -1,5 +1,7 @@
 # Jupiter Mission identity
 
+Jupiter Mission became BrawlerTUI on 31 December 2026. These files are kept unchanged. New artwork needs the maintainer's design approval.
+
 The emblem and wordmark for Jupiter Mission:
 
 | Colour | Value | For |
