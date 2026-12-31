@@ -9,7 +9,6 @@ This repository is the Jupiter Mission organisation front page. It is not a prod
 - The public page is [`profile/README.md`](profile/README.md).
 - Keep the tagline: **Open-source tools for making things. Useful on their own, better together.**
 - Keep the existing visual identity in [`assets/identity/`](assets/identity/).
-- Frater the turtle is the official mascot and logo of BrawlerTUI. Follow [`docs/design/MASCOT.md`](docs/design/MASCOT.md). Do not add, replace or publish his artwork without Finn's design approval.
 - Describe Jupiter Mission as the umbrella organisation for independent Rust libraries and software.
 - Keep the Build and Work groups, and honest product statuses. The focus is Brawler, MoonPie and Ruckus.
 - Link only publicly accessible repositories. Do not add broken links to private ones.
@@ -21,6 +20,7 @@ This repository is the Jupiter Mission organisation front page. It is not a prod
 - Jupiter Mission develops its own libraries and applications in Rust. It does not collect forks of other projects.
 - Do not add credits or lists of inspiration for projects that are not used. Always keep required licences, notices and genuine code provenance.
 - This repository is public.
+- Frater the turtle is the official mascot and logo of BrawlerTUI. Follow [`docs/design/MASCOT.md`](docs/design/MASCOT.md). Do not add, replace or publish his artwork without Finn's design approval.
 
 ## Rules
 
