@@ -15,7 +15,7 @@ This repository is the Jupiter Mission organisation front page. It is not a prod
 - Keep Blutto marked as planned until a repository exists.
 - Jupiter Mission is library-first. Bruiser owns the independent immediate-mode TUI core; Brawl is planned higher-level widgets and themes. These libraries own their APIs and must not take a direct or transitive dependency on another terminal UI framework. No API compatibility requirement.
 - Brawler is the modular Rust toolkit comprising Bruiser, Brawl, Rumble and Blutto. Those libraries keep their own names. Do not introduce a separate Brawler crate. Keep internal architectural references out of public-facing documentation.
-- Starfield and Ruckus are independent projects in this organisation, separate from Brawler. Starfield keeps its own identity and repository, with no required library dependency on it. Ruckus and Rumble evolve in response to real requirements.
+- MoonPie and Ruckus are independent projects in this organisation, separate from Brawler. MoonPie keeps its own identity and repository, with no required library dependency on it. Ruckus and Rumble evolve in response to real requirements.
 - Gristle is retired, and Domino and Strider are paused. Keep current Gristle consumers working until a reviewed migration replaces them.
 - Actively developed libraries and applications should be Rust-native. The [adoption register](docs/ADOPTION-REGISTER.md) sets the rules for preservation forks, and further acquisitions are paused.
 - This repository is public.

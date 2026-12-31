@@ -27,11 +27,11 @@ Brawler is a modular Rust toolkit for building terminal user interfaces, interac
 | Project | What it is | Status |
 | --- | --- | --- |
 | **Ruckus** | A Wayland terminal emulator | Early code |
-| **Starfield** | A terminal-centred Wayland desktop environment | Early development, source not public yet |
+| **MoonPie** | A terminal-centred Wayland desktop environment | Early development, source not public yet |
 | **Domino** | A dashboard for projects and Git status | Paused |
 | **Strider** | Session and workspace management | Paused |
 
-Each product is meant to be useful on its own. Combining them is optional. Starfield and Ruckus are independent projects under Jupiter Mission, separate from Brawler. Starfield keeps its own identity.
+Each product is meant to be useful on its own. Combining them is optional. MoonPie and Ruckus are independent projects under Jupiter Mission, separate from Brawler. MoonPie keeps its own identity.
 
 [Gristle](https://github.com/jupitermission/gristle) is retired. Rumble still uses it until a reviewed migration replaces that dependency. Arch Linux is the development platform.
 
