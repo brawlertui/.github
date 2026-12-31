@@ -7,7 +7,7 @@ This repository is the BrawlerTUI organisation front page. It is not a product r
 ## This repository
 
 - The public page is [`profile/README.md`](profile/README.md).
-- Keep the tagline: **Open-source tools for making things. Useful on their own, better together.**
+- Keep the tagline: **Your work. Your look.**
 - Keep the existing visual identity in [`assets/identity/`](assets/identity/).
 - Describe BrawlerTUI as a terminal-focused ecosystem, with a core toolkit of four libraries and independently usable companion applications. It was called BrawlerTUI until 31 December 2026.
 - Keep the toolkit and companion groups, and honest product statuses. The focus is the toolkit, MoonPie and Ruckus.

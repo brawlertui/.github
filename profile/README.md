@@ -1,6 +1,6 @@
 # BrawlerTUI
 
-Open-source tools for making things. Useful on their own, better together.
+**Your work. Your look.**
 
 BrawlerTUI is a terminal-focused ecosystem in Rust: a toolkit of four libraries, and companion applications that work without it. Use one, or combine them.
 
