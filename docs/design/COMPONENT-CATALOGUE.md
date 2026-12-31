@@ -8,7 +8,7 @@ The goal is a real component library, not a list of widgets promised for a singl
 
 | Family | Components | Ownership / stage |
 |---|---|---|
-| Foundations | Text, lists, inputs, buttons, switches, sliders, key hints, panels | Planned for Brawl, on Bruiser; Rumble native counterparts as justified. The retired Gristle gallery is the existing reference |
+| Foundations | Text, lists, inputs, buttons, switches, sliders, key hints, panels | Text, lists and panels are in Brawl, on Bruiser; the rest are planned there. Rumble native counterparts as justified. The retired Gristle gallery is the existing reference |
 | Navigation | command palette, help view, tabs, breadcrumbs, inspectors, selection and search | Brawl and Rumble, after reliable focus/input |
 | Telemetry | meter, segmented bar, numeric tile, status row, progress, sparkline, time-series plot, radial gauge, histogram | Existing Rumble meter/HUD is a reference; extend after actual clients require it |
 | Data | tables, sortable rows, log viewer, tree, filter, timeline | Domino and other clients drive reusable controls |
