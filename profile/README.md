@@ -18,7 +18,7 @@ Brawler is a modular Rust toolkit for building terminal user interfaces, interac
 | Project | What it is | Status |
 | --- | --- | --- |
 | **Blutto** | A framework for command-line tools | Planned |
-| [**Bruiser**](https://github.com/jupitermission/bruiser) | Independent immediate-mode terminal UI core | Phase 1, unreleased |
+| [**Bruiser**](https://github.com/jupitermission/bruiser) | Independent immediate-mode terminal UI core | Phase 2 complete, unreleased |
 | **Brawl** | Widgets, components and themes built on Bruiser | Planned |
 | [**Rumble**](https://github.com/jupitermission/rumble) | A pixel graphics toolkit for Wayland, with a standalone HUD runner | Early code |
 
