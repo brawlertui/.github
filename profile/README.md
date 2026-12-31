@@ -27,14 +27,12 @@ Brawler is a modular Rust toolkit for building terminal user interfaces, interac
 | Project | What it is | Status |
 | --- | --- | --- |
 | **Ruckus** | A Wayland terminal emulator | Early code |
-| **MoonPie** | A terminal-centred Wayland desktop environment | Early development, source not public yet |
-| **Domino** | A dashboard for projects and Git status | Paused |
-| **Strider** | Session and workspace management | Paused |
+| [**MoonPie**](https://crates.io/crates/moonpie-de) | A terminal-centred Wayland desktop environment | Experimental alpha, on crates.io |
 
 Each product is meant to be useful on its own. Combining them is optional. MoonPie and Ruckus are independent projects under Jupiter Mission, separate from Brawler. MoonPie keeps its own identity.
 
+Domino, a dashboard for projects and Git status, and Strider, for sessions and workspaces, are paused.
+
 [Gristle](https://github.com/jupitermission/gristle) is retired. Rumble still uses it until a reviewed migration replaces that dependency. Arch Linux is the development platform.
 
-The organisation also keeps [preservation forks](https://github.com/jupitermission/.github/blob/main/docs/ADOPTION-REGISTER.md) of eight open-source projects by other people. They keep their original authors, history and licences, and are not Jupiter Mission products.
-
-There's nothing to download yet.
+MoonPie is the first release: [moonpie-de 0.0.2-alpha.1](https://crates.io/crates/moonpie-de). It runs as a window inside an existing Wayland desktop. Its repository is not public yet. Nothing else has been released.

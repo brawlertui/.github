@@ -4,27 +4,19 @@
 
 See the [design documentation index](README.md).
 
-This is a shared, optional design language for Jupiter Mission tools and adopters, not merely a theme for individual applications. The design direction draws on the industrial computer screens of *Alien*, the analytical displays of *Blade Runner*, the vector instrumentation of *Star Wars*, and practical terminal interfaces. The desired result is original Rust software that feels like an instrument: responsive, precise, atmospheric, purposeful and keyboard-first.
+This is a shared, optional design language for Jupiter Mission tools and adopters, not merely a theme for individual applications. The desired result is original Rust software that feels like an instrument: responsive, precise, atmospheric, purposeful and keyboard-first.
 
-Take inspiration from design principles, not from exact movie screens, trademarks, fictional interfaces, characters, layouts, artwork, logos or sounds. Do not recreate a particular film prop or another product's interface. Develop a recognisable original vocabulary.
+Develop a recognisable original vocabulary. Do not recreate another product's interface, or use its trademarks, artwork, logos or sounds.
 
-| Influence | Transferable principle | Original application |
-|---|---|---|
-| Alien | Industrial utility, dense yet ordered instrumentation, monochrome phosphor | System diagnostics, compact status panels, terminal-first controls |
-| Blade Runner | Analytical displays, careful framing, cinematic atmosphere | Image inspection, data exploration and media tools |
-| Star Wars | Vector geometry, trajectories, cockpit-style instrumentation | Orbital charts, spatial navigation, constellation maps |
-| [Cool Retro Term](https://github.com/Swordfish90/cool-retro-term) | Configurable display character, separate from terminal behaviour | Optional phosphor-inspired presentation after terminal foundations are proven |
-| [eDEX-UI](https://github.com/GitSquared/edex-ui) | Real telemetry and contextual tools around a terminal | On-demand diagnostics, project-aware inspectors and connected instruments |
-| [DEX UI](https://github.com/seenaburns/dex-ui) | A visually coherent workspace around a functioning terminal | Original spatial overview and integrated instrument presentation |
+| Principle | Where it applies |
+|---|---|
+| Industrial utility: dense yet ordered instrumentation that works in one colour | System diagnostics, compact status panels, terminal-first controls |
+| Analytical displays with careful framing | Image inspection, data exploration and media tools |
+| Vector geometry and trajectories | Orbital charts, spatial navigation, constellation maps |
+| Display character kept separate from terminal behaviour | Optional presentation effects, after terminal foundations are proven |
+| Real telemetry and contextual tools around a terminal | On-demand diagnostics, project-aware inspectors and connected instruments |
 
-### Research notes — 29 December 2026
-
-- Cool Retro Term's [renderer](https://github.com/Swordfish90/cool-retro-term/blob/master/app/qml/ShaderTerminal.qml) separates CRT-style effects from the terminal content. Learn from the separation, not its exact shaders, fonts, colour profiles or interface. Crisp text, predictable performance and ordinary application compatibility come first.
-- eDEX-UI combines a terminal with system monitoring, a directory view that follows the shell, network visualisation and configurable presentation. Its [theme documentation](https://github.com/GitSquared/edex-ui/wiki/Themes) illustrates the value of separating typography, display and semantic state. The original project was archived in 2021; treat it as research, not a dependency or a supported desktop foundation.
-- DEX UI demonstrates visual integration around a real terminal but was an art experiment with much of its displayed data not connected to system providers. Take the idea of a coherent workspace, not simulated telemetry or its layout.
-- Existing independent terminal applications demonstrate viable workflows: [Impala](https://github.com/pythops/impala) uses iwd for Wi-Fi, [Bluetui](https://github.com/pythops/bluetui) works with BlueZ, [Wiremix](https://github.com/tsowell/wiremix) uses PipeWire, and [RMPC](https://github.com/mierak/rmpc) combines music browsing, terminal artwork and visualisation. Evaluate their interaction, provider fit and accessibility; do not copy their interfaces or change system backends just to adopt a UI.
-
-These are influences, not forks, dependencies or feature promises. Credit upstream projects when their work is adopted and check the exact licence before reusing code or assets.
+Credit upstream projects when their work is used, and check the exact licence before reusing code or assets.
 
 ### What matters most
 
