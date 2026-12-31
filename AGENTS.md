@@ -20,6 +20,7 @@ This repository is the BrawlerTUI organisation front page. It is not a product r
 - BrawlerTUI develops its own libraries and applications in Rust. It does not collect forks of other projects.
 - Do not add credits or lists of inspiration for projects that are not used. Always keep required licences, notices and genuine code provenance.
 - This repository is public.
+- Frater the turtle is the official mascot and logo of BrawlerTUI. Follow [`docs/design/MASCOT.md`](docs/design/MASCOT.md). Do not add, replace or publish his artwork without Finn's design approval.
 
 ## Rules
 
