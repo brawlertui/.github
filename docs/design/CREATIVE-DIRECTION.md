@@ -50,7 +50,7 @@ Jupiter Mission is an independent Rust ecosystem. This profile is for original i
 ## Project responsibilities
 
 - Bruiser: the terminal drawing core: cells, buffers, geometry, style, backend and input.
-- Brawl (planned): terminal widgets, controls and themes, built on Bruiser.
+- Brawl (Phase 1 complete): terminal widgets, controls and themes, built on Bruiser.
 - Gristle: retired. It is kept working for the projects that still use it.
 - Rumble: native pixel layout, windows, panels and HUDs. The existing Gristle page window stays until a reviewed migration; native layouts are not required to use a terminal grid.
 - Ruckus: terminal emulation, typography, keyboard, shell and editor compatibility.
