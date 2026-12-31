@@ -27,7 +27,7 @@ Wireframe only; sample values are fictional. The HUD's keys are listed in a sepa
 │ 6 tracked  3 clean  2 modified  1 unavailable              │
 │ PROJECT          BRANCH           LOCAL      REMOTE       │
 │ ▸ phospher       main             Modified   Ahead 1      │
-│   tenrin-linux   main             Clean      Last checked │
+│   moonpie        main             Clean      Last checked │
 │   gristle        feat/gallery     Modified   Unknown      │
 │   rumble         main             Clean      Last checked │
 │   ruckus         main             Clean      Last checked │
