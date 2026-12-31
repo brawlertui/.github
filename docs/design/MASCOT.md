@@ -4,7 +4,7 @@
 
 See the [design documentation index](README.md).
 
-Frater the turtle is the official mascot and logo of BrawlerTUI, the terminal-focused ecosystem that is replacing the Jupiter Mission name. His motto is **Festina lente — Make haste slowly.** His artwork is not in this repository yet, so the [existing identity files](../../assets/identity/README.md) stay in use until approved replacements are ready.
+Frater the turtle is the official mascot and logo of BrawlerTUI, the terminal-focused ecosystem that was called Jupiter Mission until 31 December 2026. His motto is **Festina lente — Make haste slowly.** His artwork is not in this repository yet. The front page keeps a plain BrawlerTUI heading until his logo is approved. The [Jupiter Mission artwork](../../assets/identity/README.md) is preserved as historical material, and is not a stand-in for him.
 
 ## What he looks like
 
