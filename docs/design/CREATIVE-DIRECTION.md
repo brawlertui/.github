@@ -39,7 +39,7 @@ Adopters own their desktop layout, distribution policy, system controls and bran
 
 Jupiter Mission's own example themes may change, grow or be retired as the design develops. This covers only the examples in Jupiter Mission's own repositories. An adopter's themes belong to that adopter.
 
-For the examples, a few excellent palettes are better than many inconsistent ones. The design should work in one colour, with no glow or wallpaper.
+For the examples, a few excellent palettes are better than many inconsistent ones. Working in one colour is a useful check, not a requirement. Colourful designs are equally welcome.
 
 Nothing here gives permission to remove installed themes, change user settings or rewrite a working theme engine. Retire an example theme only through an explicit, owner-approved change with a way back, and keep existing configurations working.
 

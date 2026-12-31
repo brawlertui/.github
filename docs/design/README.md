@@ -2,7 +2,7 @@
 
 **Status:** Approved guidelines, 30 December 2026. They guide the projects in this ecosystem and are not mandatory for third-party developers. Anything still called a candidate or proposed remains open. All implementation work remains subject to the relevant product roadmap and independent review.
 
-Original, functional retro-futuristic interfaces for Rust tools: readable terminal applications, native panels, contextual HUDs and programmable instruments. This profile owns the reusable design language, not individual adopters' desktop or distribution plans. Product-specific identity, layouts, system policy and engineering order belong to the respective product repositories. Jupiter Mission remains a toolkit of independent products. Adopters can use, customise or replace this profile.
+Original, functional interfaces for Rust tools, in any visual style: readable terminal applications, native panels, contextual HUDs and programmable instruments. This profile owns the reusable design language, not individual adopters' desktop or distribution plans. Product-specific identity, layouts, system policy and engineering order belong to the respective product repositories. Jupiter Mission remains a toolkit of independent products. Adopters can use, customise or replace this profile.
 
 | Document | Purpose |
 |---|---|
