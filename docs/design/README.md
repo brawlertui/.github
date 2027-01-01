@@ -12,6 +12,7 @@ Original, functional interfaces for Rust tools, in any visual style: readable te
 | [UX standards](UX-STANDARDS.md) | Keyboard interaction, surface selection, HUD lifecycle and accessibility |
 | [Component catalogue](COMPONENT-CATALOGUE.md) | Proposed reusable components and a component specification template |
 | [Reference screens](REFERENCE-SCREENS.md) | Original illustrative text wireframes with fictional data |
+| [Visual capability brief](VISUAL-REFERENCES.md) | The long-term creative ambition: visual range, capabilities and who would own them |
 | [Design review checklist](REVIEW-CHECKLIST.md) | Acceptance criteria, test evidence and review gates |
 
 ## Adoption and governance
