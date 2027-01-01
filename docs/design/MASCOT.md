@@ -1,6 +1,6 @@
 # Frater and BrawlerTUI branding
 
-**Status:** Creative direction approved on 1 January 2027. Production asset exports are review candidates; the existing organisation avatar and profile heading are not replaced until Finn approves the exported artwork.
+**Status:** Creative direction and the initial exported branding kit approved by Finn on 1 January 2027. The [branding assets and source files](../../assets/branding/README.md) accompany this guide.
 
 See the [design documentation index](README.md).
 
@@ -14,7 +14,7 @@ Frater is an original vintage prizefighter tortoise, inspired by the visual cons
 
 The **Arcade (1992)** 16-bit design is the canonical reference. The same Frater can be rendered at four different levels of pixel detail.
 
-| Style | Era | Candidate native grid | Intended use |
+| Style | Era | Native grid | Intended use |
 | --- | --- | --- | --- |
 | Classic | 1985 / 8-bit | 32 × 32 | Small icons and minimal terminal graphics |
 | Retro | 1989 / home computer | 48 × 48 | Retro splash screens |
@@ -27,7 +27,7 @@ Each has full-colour and monochrome versions. Keep the pose, personality, shell 
 
 Spell the name **BrawlerTUI**, as one word. The wordmark uses original chunky, squared pixel lettering; it can stand alone, or sit beside Frater. Use the tagline with its exact spelling and punctuation. Prefer the Arcade ivory-and-cyan wordmark on a dark ground; a monochrome light or dark version and an Electric Dusk lavender alternative are available as design directions. Do not stretch the wordmark, change its letterforms or recolour it arbitrarily. Leave clear space at least one capital stroke wide.
 
-| Colour | Candidate hex | Role |
+| Colour | Hex | Role |
 | --- | --- | --- |
 | Midnight charcoal-plum | `#201C2B` | Dark brand surface |
 | Ivory | `#F4DBA5` | Brawler lettering |
@@ -56,7 +56,7 @@ Frater can appear as an optional Easter egg, splash screen or demonstration. He 
 ## Review and publication
 
 - The original mascot references and newly approved creative direction remain the design basis.
-- The production artwork and export archive are being reviewed outside this public repository. No candidate artwork is added by this guide update.
+- The initial brand kit lives in [assets/branding](../../assets/branding/README.md). Its sprite atlas remains experimental; refine and test it before integration into products.
 - Do not replace, redraw, restyle or publish mascot artwork, wordmarks, avatars or animations without Finn's design approval.
 - Preserve existing licence terms and third-party notices. Do not revive Jupiter Mission branding as an active identity.
-- No GitHub settings, profile artwork, release or library code changes are implied by this guide.
+- The Arcade colour avatar and profile banner are the default organisation branding. Future avatar and profile-artwork changes require approval. This guide does not imply release or library code changes.
