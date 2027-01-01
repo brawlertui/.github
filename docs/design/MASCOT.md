@@ -1,29 +1,62 @@
-# Frater
+# Frater and BrawlerTUI branding
 
-**Status:** Approved decision, 31 December 2026.
+**Status:** Creative direction approved on 1 January 2027. Production asset exports are review candidates; the existing organisation avatar and profile heading are not replaced until Finn approves the exported artwork.
 
 See the [design documentation index](README.md).
 
-Frater the turtle is the official mascot and logo of BrawlerTUI, the terminal-focused ecosystem that was called Jupiter Mission until 31 December 2026. His motto is **Festina lente — Make haste slowly.** His artwork is not in this repository yet. The front page keeps a plain BrawlerTUI heading until his logo is approved. The [Jupiter Mission artwork](../../assets/identity/README.md) is preserved as historical material, and is not a stand-in for him.
+BrawlerTUI is a terminal-focused ecosystem in Rust. Its tagline is **Your work. Your look.** Frater the turtle is its official mascot and the basis of its logo. His motto is **Festina lente — Make haste slowly.**
 
-## What he looks like
+The former Jupiter Mission artwork and the earlier green turtle concepts are historical material, not active branding. The [historical artwork inventory](../../assets/identity/README.md) is retained unchanged.
 
-A friendly turtle with a domed dark green shell, cream seams and rim, light green skin, a cream underside, an oval eye and a small smile. He walks to the right with his head up. Every version should be recognisable as the same turtle.
+## Character
 
-## Which version to use
+Frater is an original vintage prizefighter tortoise, inspired by the visual constraints of 1980s and 1990s computer graphics, not any particular game character. He is stocky and weathered, with a high bronze shell, two diagonal shell scratches, warm muted skin, an angular beak and oversized coral boxing gloves. His confidence is quiet, patient and slightly mischievous. He has no ninja mask, headband, coloured limb bands, belt or superhero proportions.
 
-| Version | Where |
-| --- | --- |
-| Pixel art | Terminal applications, demonstrations and animations |
-| Monochrome | GitHub avatars, documentation and wordmarks |
-| Full colour | Websites and promotional artwork |
+The **Arcade (1992)** 16-bit design is the canonical reference. The same Frater can be rendered at four different levels of pixel detail.
+
+| Style | Era | Candidate native grid | Intended use |
+| --- | --- | --- | --- |
+| Classic | 1985 / 8-bit | 32 × 32 | Small icons and minimal terminal graphics |
+| Retro | 1989 / home computer | 48 × 48 | Retro splash screens |
+| Arcade | 1992 / 16-bit | 64 × 64 | Primary mascot, branding and animation |
+| Deluxe | 1994 / arcade | 80 × 80 | Detailed illustrations and banners |
+
+Each has full-colour and monochrome versions. Keep the pose, personality, shell and glove design recognisable. The monochrome version is suitable for icons and limited-colour displays.
+
+## Wordmark and palette
+
+Spell the name **BrawlerTUI**, as one word. The wordmark uses original chunky, squared pixel lettering; it can stand alone, or sit beside Frater. Use the tagline with its exact spelling and punctuation. Prefer the Arcade ivory-and-cyan wordmark on a dark ground; a monochrome light or dark version and an Electric Dusk lavender alternative are available as design directions. Do not stretch the wordmark, change its letterforms or recolour it arbitrarily. Leave clear space at least one capital stroke wide.
+
+| Colour | Candidate hex | Role |
+| --- | --- | --- |
+| Midnight charcoal-plum | `#201C2B` | Dark brand surface |
+| Ivory | `#F4DBA5` | Brawler lettering |
+| Electric cyan | `#44B8D1` | TUI lettering |
+| Coral | `#E45A49` | Gloves and accent |
+| Violet | `#7659D6` | Secondary Arcade accent |
+| Lavender | `#8874D9` | Electric Dusk alternative |
+| Raspberry | `#E99EBA` | Electric Dusk accent |
+
+Brand colours do not govern application themes. Colourful interfaces are welcome, and phosphor, ember, neon and other styles are optional palettes. No signature phosphor-green branding. Maintain visual contrast and never use colour alone to communicate status.
+
+## Asset formats
+
+- Standalone high-resolution transparent PNGs for illustrations.
+- Native-resolution transparent PNGs for sprites; integer pixel coordinates, binary alpha and nearest-neighbour scaling.
+- Editable vector wordmark and transparent PNG exports, with and without the tagline, in primary and monochrome treatments.
+- Square Arcade mascot avatar with safe space for circular cropping.
+- An initial Arcade animation atlas has 80 × 80 cells, four frames per row and five rows (idle, walk, jab, victory, sleep). Colour and monochrome use the same geometry. It includes frame timing and anchor metadata; this is a review candidate, not a shipped library capability.
+
+Keep source art and generated exports together when approved. Record derivation and provenance. Do not claim that concepts or first-pass sprites are final production assets before review, or claim trademark clearance.
 
 ## In applications
 
-Frater can appear as an Easter egg in our own applications. It is always optional. He should never get in the way of work, hide information or stand in for a real status. The libraries do not require him, and nobody building with them needs to use him.
+Frater can appear as an optional Easter egg, splash screen or demonstration. He must never obscure work, hide information or masquerade as real status. Motion must be optional, and a static or disabled-motion alternative available. None of the libraries requires the mascot, and users can choose their own visual identity.
 
-## Changing the artwork
+## Review and publication
 
-- Start from the existing Frater artwork. Keep his appearance and character.
-- Do not replace, redraw or restyle existing artwork without the maintainer's design approval.
-- Do not publish new artwork, or use it as an avatar or logo, without that approval.
+- The original mascot references and newly approved creative direction remain the design basis.
+- The production artwork and export archive are being reviewed outside this public repository. No candidate artwork is added by this guide update.
+- Do not replace, redraw, restyle or publish mascot artwork, wordmarks, avatars or animations without Finn's design approval.
+- Preserve existing licence terms and third-party notices. Do not revive Jupiter Mission branding as an active identity.
+- No GitHub settings, profile artwork, release or library code changes are implied by this guide.
