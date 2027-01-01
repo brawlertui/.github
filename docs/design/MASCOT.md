@@ -6,7 +6,7 @@ See the [design documentation index](README.md).
 
 BrawlerTUI is a terminal-focused ecosystem in Rust. Its tagline is **Your work. Your look.** Frater the turtle is its official mascot and the basis of its logo. His motto is **Festina lente — Make haste slowly.**
 
-The former Jupiter Mission artwork and the earlier green turtle concepts are historical material, not active branding. The [historical artwork inventory](../../assets/identity/README.md) is retained unchanged.
+The earlier green turtle concepts are historical material, not active branding. Artwork from before BrawlerTUI is kept only in this repository's Git history.
 
 ## Character
 
@@ -58,5 +58,5 @@ Frater can appear as an optional Easter egg, splash screen or demonstration. He 
 - The original mascot references and newly approved creative direction remain the design basis.
 - The initial brand kit lives in [assets/branding](../../assets/branding/README.md). Its sprite atlas remains experimental; refine and test it before integration into products.
 - Do not replace, redraw, restyle or publish mascot artwork, wordmarks, avatars or animations without Finn's design approval.
-- Preserve existing licence terms and third-party notices. Do not revive Jupiter Mission branding as an active identity.
+- Preserve existing licence terms and third-party notices. Do not revive earlier branding as an active identity.
 - The Arcade colour avatar and profile banner are the default organisation branding. Future avatar and profile-artwork changes require approval. This guide does not imply release or library code changes.
