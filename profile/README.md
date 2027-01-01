@@ -1,14 +1,14 @@
 # BrawlerTUI
 
-**Your work. Your look.**
+![BrawlerTUI — Your work. Your look. Frater Arcade, our tortoise mascot.](../assets/branding/previews/brawlertui-profile-banner.png)
 
 BrawlerTUI is a terminal-focused ecosystem in Rust: a toolkit of four libraries, and companion applications that work without it. Use one, or combine them.
 
-Its parts are independent and modular. Interfaces can be colourful and expressive, and no look is imposed: that choice belongs to whoever builds them.
+It is for colourful, expressive terminal interfaces that you can make your own. No look is imposed.
 
-Frater the turtle is the mascot. His motto is *Festina lente*: make haste slowly.
+Frater the turtle is our mascot, drawn in the style of 1992 arcade pixel art. His motto is *Festina lente*: make haste slowly.
 
-Until 31 December 2026 this organisation was called Jupiter Mission.
+[Branding guide](../docs/design/MASCOT.md) · [Frater artwork and assets](../assets/branding/README.md)
 
 ### The toolkit
 
