@@ -18,7 +18,7 @@ For building terminal interfaces, interactive applications and graphics.
 | --- | --- | --- |
 | **Blutto** | A framework for command-line tools | Planned |
 | [**Bruiser**](https://github.com/brawlertui/bruiser) | Independent immediate-mode terminal UI core | [0.1.0 on crates.io](https://crates.io/crates/brawlertui-bruiser) |
-| [**Brawl**](https://github.com/brawlertui/brawl) | Widgets, components and themes built on Bruiser | Phase 1 complete, unreleased |
+| [**Brawl**](https://github.com/brawlertui/brawl) | Widgets, components and themes built on Bruiser | [0.1.0 on crates.io](https://crates.io/crates/brawlertui-brawl) |
 | [**Rumble**](https://github.com/brawlertui/rumble) | A pixel graphics toolkit for Wayland, with a standalone HUD runner | Early code |
 
 ### Companion applications
@@ -34,4 +34,4 @@ Domino, a dashboard for projects and Git status, and Strider, for sessions and w
 
 [Gristle](https://github.com/brawlertui/gristle) is retired. Rumble still uses it until a reviewed migration replaces that dependency. Arch Linux is the development platform.
 
-Two packages have been released. [brawlertui-bruiser 0.1.0](https://crates.io/crates/brawlertui-bruiser) is the first library. [moonpie-de 0.0.2-alpha.1](https://crates.io/crates/moonpie-de) is an early MoonPie, which runs as a window inside an existing Wayland desktop. Later MoonPie releases will be called `brawlertui-moonpie`. Its repository is not public yet.
+Three packages have been released. [brawlertui-bruiser 0.1.0](https://crates.io/crates/brawlertui-bruiser) and [brawlertui-brawl 0.1.0](https://crates.io/crates/brawlertui-brawl) are the first libraries. [moonpie-de 0.0.2-alpha.1](https://crates.io/crates/moonpie-de) is an early MoonPie, which runs as a window inside an existing Wayland desktop. Later MoonPie releases will be called `brawlertui-moonpie`. Its repository is not public yet.
