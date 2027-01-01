@@ -1,0 +1,20 @@
+{
+  "schema": "brawlertui-frater-atlas-1",
+  "character": "Frater Arcade",
+  "image": "frater-arcade-colour-atlas.png",
+  "monochrome_image": "frater-arcade-monochrome-atlas.png",
+  "frame_width": 80,
+  "frame_height": 80,
+  "columns": 4,
+  "rows": 5,
+  "origin": "top-left",
+  "anchor": { "x": 40, "y": 76 },
+  "facing": "right",
+  "animations": {
+    "idle": { "row": 0, "frames": [0,1,2,3], "duration_ms": [420,420,420,420], "loop": true },
+    "walk": { "row": 1, "frames": [0,1,2,3], "duration_ms": [140,140,140,140], "loop": true },
+    "jab": { "row": 2, "frames": [0,1,2,3], "duration_ms": [90,70,90,170], "loop": false },
+    "victory": { "row": 3, "frames": [0,1,2,3], "duration_ms": [180,180,350,350], "loop": false },
+    "sleep": { "row": 4, "frames": [0,1,2,3], "duration_ms": [650,650,650,650], "loop": true }
+  }
+}
