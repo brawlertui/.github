@@ -4,6 +4,10 @@
 
 BrawlerTUI is a terminal-focused ecosystem in Rust: a toolkit of four libraries, and companion applications that work without it. Use one, or combine them.
 
+Its parts are independent and modular. Interfaces can be colourful and expressive, and no look is imposed: that choice belongs to whoever builds them.
+
+Frater the turtle is the mascot. His motto is *Festina lente*: make haste slowly.
+
 Until 31 December 2026 this organisation was called Jupiter Mission.
 
 ### The toolkit
@@ -13,7 +17,7 @@ For building terminal interfaces, interactive applications and graphics.
 | Project | What it is | Status |
 | --- | --- | --- |
 | **Blutto** | A framework for command-line tools | Planned |
-| [**Bruiser**](https://github.com/brawlertui/bruiser) | Independent immediate-mode terminal UI core | Phase 2 complete, unreleased |
+| [**Bruiser**](https://github.com/brawlertui/bruiser) | Independent immediate-mode terminal UI core | [0.1.0 on crates.io](https://crates.io/crates/brawlertui-bruiser) |
 | [**Brawl**](https://github.com/brawlertui/brawl) | Widgets, components and themes built on Bruiser | Phase 1 complete, unreleased |
 | [**Rumble**](https://github.com/brawlertui/rumble) | A pixel graphics toolkit for Wayland, with a standalone HUD runner | Early code |
 
@@ -30,4 +34,4 @@ Domino, a dashboard for projects and Git status, and Strider, for sessions and w
 
 [Gristle](https://github.com/brawlertui/gristle) is retired. Rumble still uses it until a reviewed migration replaces that dependency. Arch Linux is the development platform.
 
-MoonPie is the first release: [moonpie-de 0.0.2-alpha.1](https://crates.io/crates/moonpie-de). It runs as a window inside an existing Wayland desktop. Its repository is not public yet. Nothing else has been released.
+Two packages have been released. [brawlertui-bruiser 0.1.0](https://crates.io/crates/brawlertui-bruiser) is the first library. [moonpie-de 0.0.2-alpha.1](https://crates.io/crates/moonpie-de) is an early MoonPie, which runs as a window inside an existing Wayland desktop. Later MoonPie releases will be called `brawlertui-moonpie`. Its repository is not public yet.
