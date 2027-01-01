@@ -82,14 +82,15 @@ These are candidate use cases, not commitments to BrawlerTUI-owned applications.
 
 ## Where things stand
 
-Checked against the public code on 1 January 2027: Bruiser and Brawl 0.1.0, and Rumble at `dcc4ba4`.
+Checked against the public code on 1 January 2027: Bruiser and Brawl 0.1.1, and Rumble at `dcc4ba4`.
 
 | Capability | Status |
 |---|---|
 | Panels, lists, wrapped text, gauges, progress bars and optional themes | Implemented and tested in Brawl |
+| Time-series charts (line, area and mirrored, drawn in braille) and data palettes | Implemented and tested in Brawl, since 0.1.1 |
 | Full colour, changed-cells-only drawing, keyboard, mouse and resizing | Implemented and tested in Bruiser |
 | Native Wayland panels, meters and HUDs | Early code in Rumble |
 | Tables, tabs and text input | Planned for Brawl, when an application needs them |
 | Trees, checkboxes, menus and dialogs | Not yet scoped |
-| Charts, braille drawing, large lettering and sprites | Possible on Bruiser now, drawn by the application. No library support yet |
+| Other charts, general braille drawing, large lettering and sprites | Possible on Bruiser now, drawn by the application. No library support yet |
 | Images inside a terminal | Not supported yet |
