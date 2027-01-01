@@ -31,7 +31,7 @@ Credit upstream projects when their work is used, and check the exact licence be
 
 ### Brand and product expression
 
-BrawlerTUI's product names and public tagline stay intact: **Your work. Your look.** The shared visual language belongs in structure, typography, precise geometry, purposeful data and consistent interaction rather than a mandatory palette or common chrome. Each product remains independently useful and recognisable. The Jupiter Mission artwork is preserved as historical material. Do not design or change a logo as part of an interface change.
+BrawlerTUI's product names and public tagline stay intact: **Your work. Your look.** The shared visual language belongs in structure, typography, precise geometry, purposeful data and consistent interaction rather than a mandatory palette or common chrome. Each product remains independently useful and recognisable. Do not design or change a logo as part of an interface change.
 
 Adopters own their desktop layout, distribution policy, system controls and branding. MoonPie is an independent desktop project in the BrawlerTUI ecosystem with its own identity. No library requires MoonPie. Barless and spatial environments can use the same reusable components as ordinary desktops. Product-specific choices about a drop-down console, workspace layout, session changes and deployment belong to the respective product documentation. This profile does not authorise compositor or service replacement.
 
