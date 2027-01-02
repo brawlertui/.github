@@ -12,19 +12,19 @@ Frater the turtle is our mascot, drawn in the style of 1992 arcade pixel art. Hi
 
 ### Start here
 
-Build your first terminal app from [**brawlertui/brawlertui**](https://github.com/brawlertui/brawlertui), the home of the main library, Bruiser and Brawl. With Git and Rust 1.85 or later:
+Build your first terminal app with [**brawlertui**](https://crates.io/crates/brawlertui), the main library. With Rust 1.85 or later:
 
 ```sh
-git clone https://github.com/brawlertui/brawlertui
-cd brawlertui
-cargo run --locked -p brawlertui --example first_screen
+cargo new my-app
+cd my-app
+cargo add brawlertui
 ```
 
-Resize the terminal to see the panel fit. Press **q** or **Esc** to quit.
+Copy the [first screen](https://github.com/brawlertui/brawlertui/blob/main/brawlertui/examples/first_screen.rs) into `src/main.rs`, then run `cargo run`. Resize the terminal to see the panel fit. Press **q** or **Esc** to quit.
 
-Then read the [first screen's source](https://github.com/brawlertui/brawlertui/blob/main/brawlertui/examples/first_screen.rs), and follow the [tutorial](https://github.com/brawlertui/brawlertui/blob/main/docs/tutorial.md) to add state, keyboard controls, themes and tests.
+Then follow the [tutorial](https://github.com/brawlertui/brawlertui/blob/main/docs/tutorial.md) to add state, keyboard controls, themes and tests, or try the [examples](https://github.com/brawlertui/brawlertui#explore-the-examples).
 
-The `brawlertui` crate is not on crates.io yet, so for now it is used from that checkout. Bruiser and Brawl are published, and each can be used without it.
+`brawlertui` brings Bruiser and Brawl together. Each can also be used without it. All three are developed in [brawlertui/brawlertui](https://github.com/brawlertui/brawlertui).
 
 ### The toolkit
 
@@ -32,7 +32,7 @@ For building terminal interfaces, interactive applications and graphics.
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| [**brawlertui**](https://github.com/brawlertui/brawlertui) | The main library: Bruiser and Brawl through one dependency | Working, not on crates.io yet |
+| [**brawlertui**](https://github.com/brawlertui/brawlertui) | The main library: Bruiser and Brawl through one dependency | [0.1.0 on crates.io](https://crates.io/crates/brawlertui) |
 | [**Bruiser**](https://github.com/brawlertui/brawlertui/tree/main/bruiser) | Independent immediate-mode terminal UI core | [0.1.1 on crates.io](https://crates.io/crates/brawlertui-bruiser) |
 | [**Brawl**](https://github.com/brawlertui/brawlertui/tree/main/brawl) | Widgets, components and themes built on Bruiser | [0.1.1 on crates.io](https://crates.io/crates/brawlertui-brawl) |
 | [**Rumble**](https://github.com/brawlertui/rumble) | A pixel graphics toolkit for Wayland, with a standalone HUD runner | Early code |
@@ -53,4 +53,4 @@ Domino, a dashboard for projects and Git status, and Strider, for sessions and w
 
 [Gristle](https://github.com/brawlertui/gristle) is retired. Rumble still uses it until a reviewed migration replaces that dependency. Arch Linux is the development platform.
 
-Three packages have been released. [brawlertui-bruiser 0.1.1](https://crates.io/crates/brawlertui-bruiser) and [brawlertui-brawl 0.1.1](https://crates.io/crates/brawlertui-brawl) are the first libraries. [moonpie-de 0.0.2-alpha.1](https://crates.io/crates/moonpie-de) is an early MoonPie, which runs as a window inside an existing Wayland desktop. Later MoonPie releases will be called `brawlertui-moonpie`. Its repository is not public yet.
+Four packages have been released. [brawlertui 0.1.0](https://crates.io/crates/brawlertui), [brawlertui-bruiser 0.1.1](https://crates.io/crates/brawlertui-bruiser) and [brawlertui-brawl 0.1.1](https://crates.io/crates/brawlertui-brawl) are the libraries. [moonpie-de 0.0.2-alpha.1](https://crates.io/crates/moonpie-de) is an early MoonPie, which runs as a window inside an existing Wayland desktop. Later MoonPie releases will be called `brawlertui-moonpie`. Its repository is not public yet.
