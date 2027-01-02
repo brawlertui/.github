@@ -10,7 +10,7 @@ The goal is a real component library, not a list of widgets promised for a singl
 |---|---|---|
 | Foundations | Text, lists, inputs, buttons, switches, sliders, key hints, panels | Text, lists and panels are in Brawl, on Bruiser; the rest are planned there. Rumble native counterparts as justified. The retired Gristle gallery is the existing reference |
 | Navigation | command palette, help view, tabs, breadcrumbs, inspectors, selection and search | Brawl and Rumble, after reliable focus/input |
-| Telemetry | meter, segmented bar, numeric tile, status row, progress, sparkline, time-series plot, radial gauge, histogram | Existing Rumble meter/HUD is a reference; extend after actual clients require it |
+| Telemetry | meter, segmented bar, numeric tile, status row, progress, sparkline, time-series plot, radial gauge, histogram | Brawl has a gauge, a progress bar and a time-series chart. Existing Rumble meter/HUD is a reference; extend after actual clients require it |
 | Data | tables, sortable rows, log viewer, tree, filter, timeline | Domino and other clients drive reusable controls |
 | Spatial | node, connector, viewport, map, radial/orbital view, radar-style plot, wireframe, topology, treemap | Character-based drawing on Bruiser where useful; Rumble future native scene/canvas work; adopting workspaces own layout policy and graph meaning |
 | Media | image picker, pixel/ASCII artwork, waveform, spectrum, spectrogram, optional visualiser | Existing picker where applicable; new work bounded by actual data sources |
