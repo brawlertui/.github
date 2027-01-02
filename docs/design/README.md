@@ -25,4 +25,4 @@ Original, functional interfaces for Rust tools, in any visual style: readable te
 - New product-specific design documents can reference this index and explain justified exceptions; do not duplicate the entire shared standard.
 - Do not enable CI, merge or release as a consequence of a design-only change.
 
-The public project roadmaps for [Bruiser](https://github.com/brawlertui/bruiser/blob/main/ROADMAP.md) and [Rumble](https://github.com/brawlertui/rumble/blob/main/ROADMAP.md) inform the boundaries of this profile. This is not a substitute for those roadmaps or a certificate of accessibility or implementation completeness.
+The public project roadmaps for [the main library, Bruiser and Brawl](https://github.com/brawlertui/brawlertui/blob/main/ROADMAP.md) and [Rumble](https://github.com/brawlertui/rumble/blob/main/ROADMAP.md) inform the boundaries of this profile. This is not a substitute for those roadmaps or a certificate of accessibility or implementation completeness.
