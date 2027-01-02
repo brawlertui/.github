@@ -52,7 +52,7 @@ BrawlerTUI is an independent Rust ecosystem. This profile is for original instru
 ## Project responsibilities
 
 - Bruiser: the terminal drawing core: cells, buffers, geometry, style, backend and input.
-- Brawl (Phase 1 complete): terminal widgets, controls and themes, built on Bruiser.
+- Brawl: terminal widgets, controls and themes, built on Bruiser.
 - Gristle: retired. It is kept working for the projects that still use it.
 - Rumble: native pixel layout, windows, panels and HUDs on Wayland. Pixel graphics, animation and visualisation for terminal applications are its future direction, pending an architectural review. None of that is built. The existing Gristle page window stays until a reviewed migration; native layouts are not required to use a terminal grid.
 - Ruckus: terminal emulation, typography, keyboard, shell and editor compatibility.
